@@ -1,0 +1,13 @@
+# Reloj humano · supuestos del modelo
+
+Cada paso lógico representa un segundo. Un segundo de reloj de presentación aporta hasta 60 pasos según el selector. Si el equipo se detiene se recorta el delta de cada fotograma a 0,35 s. Los botones añaden 60 o 1.800 pasos completos. El reloj de procesamiento se mide por separado. En Node no hay presentación. El ciclo de luz parte a las 08 h y la jornada de prueba termina a las 08 h siguientes.
+
+La función duration multiplica las bases por 0,82 + 0,36 × paciencia. La bebida ocupa 85 segundos de base, la comida 1.050, la conversación 480, la entrega a dos 210, la pausa 600, el reposo 1.300, el oficio 4.100 y la preparación 3.200. Los participantes de un diálogo comparten plazo. El servicio empieza al alcanzar el puesto. La tabla done excluye trayectos y tareas incompletas. La tabla seconds asigna cada segundo por persona a una categoría, incluidos accesos, esperas y actividades en curso. Una pareja en un diálogo son dos participaciones y un encuentro. Las interrupciones antes de completar una pausa pueden dejar tiempo invertido sin participación terminada.
+
+El modelo previo integraba las necesidades con 0,35 por segundo. El actual usa 0,006 en vigilia y 0,001 durante sueño. Una ventana nocturna individual depende de la autonomía y de la paciencia. La sed o el hambre extremas pueden interrumpirla y habilitar su recuperación posterior. No se observaron interrupciones nocturnas en la jornada principal. La responsabilidad regula el presupuesto laboral. La lluvia penaliza el trabajo hortícola. Movilidad condicionada por residencia, oficio y noticias. Ventanas entre viajes de 2.400 s fuera del hogar y 4.200 o 10.500 s en origen. No se prolongó artificialmente la longitud de la ruta.
+
+## Relaciones dirigidas
+
+Cada cinco minutos se comprueba la cercanía, con visibilidad y separación entre interior y exterior. Ver a alguien sólo alimenta seen. La conversación y la entrega completadas llaman a record. El aviso transmitido tampoco crea un tercer vínculo. La familiaridad pierde peso por tiempo y depende de rasgos propios. Un vecino visto sigue reconocible ocho horas sin nuevo contacto. Los grados 2 y 3 requieren familiaridad efectiva superior a 0,025 y 0,13. El grado 4 requiere superar 0,19 y dos colaboraciones. Los grados 5 y 6 requieren superar respectivamente 0,33 y 0,52 y confianza superior a 0,55 y 0,66. Son reglas de lectura sin tope de amistades. Activo significa contacto en las últimas seis horas, independientemente del grado. Los registros se conservan. La familiaridad interviene en la elección de pareja y destino.
+
+Son hipótesis de diseño. Los tiempos no proceden de encuestas históricas, mediciones clínicas ni observaciones etnográficas.

@@ -1,0 +1,122 @@
+{
+ "controlled": [
+  {
+   "key": "alegría",
+   "pose": {
+    "speaker": false,
+    "rest": false,
+    "work": true,
+    "pair": false,
+    "smile": 0.9584400000000001,
+    "fear": 0,
+    "sad": 0,
+    "effort": 0.31628520000000004,
+    "fatigue": 0,
+    "attention": 0.40254480000000004,
+    "open": 0
+   }
+  },
+  {
+   "key": "preocupación",
+   "pose": {
+    "speaker": false,
+    "rest": false,
+    "work": true,
+    "pair": false,
+    "smile": 0,
+    "fear": 0,
+    "sad": 0.6996612,
+    "effort": 0.31628520000000004,
+    "fatigue": 0,
+    "attention": 0.40254480000000004,
+    "open": 0
+   }
+  },
+  {
+   "key": "cansancio",
+   "pose": {
+    "speaker": false,
+    "rest": false,
+    "work": true,
+    "pair": false,
+    "smile": 0,
+    "fear": 0,
+    "sad": 0,
+    "effort": 0.31628520000000004,
+    "fatigue": 0.9584400000000001,
+    "attention": 0.40254480000000004,
+    "open": 0.07667520000000001
+   }
+  }
+ ],
+ "live": [
+  {
+   "name": "Inés Lillo",
+   "goal": "Agua",
+   "pose": {
+    "speaker": false,
+    "rest": false,
+    "work": true,
+    "pair": false,
+    "smile": 0.022157662907346533,
+    "fear": 0,
+    "sad": 0,
+    "effort": 0.30327000000000004,
+    "fatigue": 0.5043599089226876,
+    "attention": 0.38598,
+    "open": 0.04034879271381501
+   }
+  },
+  {
+   "name": "Eusebio Soto",
+   "goal": "Conversar",
+   "pose": {
+    "speaker": false,
+    "rest": false,
+    "work": false,
+    "pair": true,
+    "smile": 0.020349600141752924,
+    "fear": 0,
+    "sad": 0,
+    "effort": 0.1617936656,
+    "fatigue": 0.07234277498927327,
+    "attention": 0.293804,
+    "open": 0.005787421999141862
+   }
+  },
+  {
+   "name": "José Farías",
+   "goal": "Cocina",
+   "pose": {
+    "speaker": false,
+    "rest": false,
+    "work": true,
+    "pair": false,
+    "smile": 0.023967158171373428,
+    "fear": 0,
+    "sad": 0,
+    "effort": 0.327393,
+    "fatigue": 0.06136557505946505,
+    "attention": 0.416682,
+    "open": 0.004909246004757204
+   }
+  },
+  {
+   "name": "Marcos Carvajal",
+   "goal": "Reposo",
+   "pose": {
+    "speaker": false,
+    "rest": false,
+    "work": false,
+    "pair": false,
+    "smile": 0.02546956506761046,
+    "fear": 0,
+    "sad": 0,
+    "effort": 0,
+    "fatigue": 0.738519035037491,
+    "attention": 0,
+    "open": 0.059081522802999276
+   }
+  }
+ ]
+}

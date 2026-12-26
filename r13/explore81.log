@@ -1,0 +1,45 @@
+{
+  log: [
+    {
+      time: 149.99999999999986,
+      contacts: 35,
+      completed: 345,
+      groups: 2,
+      success: 0,
+      relays: 1,
+      observers: 0
+    },
+    {
+      time: 300.00000000003394,
+      contacts: 67,
+      completed: 628,
+      groups: 5,
+      success: 1,
+      relays: 1,
+      observers: 0
+    },
+    {
+      time: 450.00000000006804,
+      contacts: 98,
+      completed: 922,
+      groups: 6,
+      success: 1,
+      relays: 2,
+      observers: 0
+    }
+  ],
+  stations: [
+    [ 'Banco', true, 39, true ],
+    [ 'Agua', true, 48, true ],
+    [ 'Suministros', true, 28, true ],
+    [ 'Diálogo A', true, 0, true ],
+    [ 'Diálogo B', true, 0, true ],
+    [ 'Fogata', true, 38, true ],
+    [ 'Puerta', true, 46, true ],
+    [ 'Silla', true, 45, true ],
+    [ 'Barril', true, 36, true ],
+    [ 'Agua norte', false, 0, true ]
+  ],
+  restored: true,
+  held: 5
+}

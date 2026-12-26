@@ -1,0 +1,7 @@
+# Persistencia mundial · esquema 100
+
+Guardar mundo descarga JSON comprimido con gzip si hay CompressionStream. Recuperar abre el archivo, construye un mundo candidato, comprueba versión, población, grafo, perfiles, reloj, trayectos, referencias, reservas, flujos, inventario y resultados registrados. El mundo activo continúa si el candidato se rechaza. No hay migración automática de V0.9. Use partidas propias. La validación estructural no constituye autenticación.
+
+Los datos funcionales incluyen semilla, reloj, controles, relieve húmedo por zona, grafo y cierres, residencia, objetivo, trayecto, carga, turnos, posiciones, noticias, recuerdos, relaciones, actividad, estado de las parejas, historial reciente y contadores. Los círculos se vuelven a inferir de la red recuperada. La cámara orbital, fotogramas de transición, temporizadores visuales y poses esqueléticas se reconstruyen. Los cronómetros y el coste de dibujo no se comparan como estado funcional.
+
+Checks10 detiene una carga, guarda y restaura con camino cerrado, comprueba igualdad sin costes de CPU, reabre y avanza ambas instancias otros 120 s. También provoca cinco corrupciones independientes de ID, responsable, saldo, ubicación y progreso. El ensayo de navegador comprueba la descarga y reapertura del archivo real. No se garantiza compatibilidad con archivos editados externamente ni tolerancia a todos los daños posibles.

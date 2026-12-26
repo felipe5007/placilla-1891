@@ -1,0 +1,9 @@
+# Relaciones dirigidas · V0.8.1
+
+Cada registro conserva sujeto, destinatario, primera y última interacción, familiaridad, afinidad, confianza para tareas y datos, gratitud, respeto, expectativa, colaboraciones y las últimas 16 variaciones. La dirección importa. Una declaración del jugador y el crédito que le da un receptor son hechos distintos.
+
+La familiaridad sube una fracción de la distancia a uno, modulada por sociabilidad. La actualización de confianza para un resultado favorable de intensidad q añade q × (1 − confianza) × (0,45 + 0,48 × confianza disposicional). Para resultados negativos multiplica q por la confianza actual y el mismo factor. Un incumplimiento solo repercute en compañeros que ya aportaron. La cautela temporal reduce durante 35 s el valor de colaborar. Un cumplimiento posterior puede restaurar confianza. La expectativa suaviza el historial reciente con peso 0,2 y por ahora sirve de diagnóstico.
+
+La compatibilidad usa diferencias continuas de sociabilidad, cooperación y motivación de suministro. Modera cuánto aumenta la afinidad después de una experiencia favorable. Recibir ayuda aumenta gratitud. Prestar un servicio reduce el saldo subjetivo de reciprocidad. Las colaboraciones previas añaden hasta 0,024 a la preferencia. Esa preferencia afecta elección de interlocutor, ayuda y reclutamiento. El respeto también aporta un ajuste pequeño. El olvido reduce familiaridad y afinidad y aproxima ambas confianzas a 0,5. Se retiran vínculos casi extinguidos tras más de 900 s sin trato.
+
+Las etiquetas se recalculan desde los valores. Por ejemplo, amistad modelada requiere tres encargos, afinidad superior a 0,45 y familiaridad superior a 0,58, sin tensión prioritaria. La mera coincidencia física no establece amistad. No hay un guion de disculpas ni una inferencia de engaño. Las normas funcionales son limitadas a reciprocidad, prudencia y refuerzo de colaboración. La prioridad en filas sigue siendo una regla del coordinador.

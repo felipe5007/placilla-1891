@@ -1,0 +1,7 @@
+# Emoción y habituación · V0.7.1
+
+Cada uno de los doce canales conserva intensidad, causa, instante y decaimiento. affect pondera magnitud por intensidad, sensibilidad, rapidez y estabilidad individuales, coincidencia con la meta, sed, ánimo y aprendizaje. La respuesta se acota y se modula por causa y clave. En filterSignal la ganancia es 1/(1+0,56(n−1)) con mínimo 0,13 o 0,45 si la magnitud es al menos 0,8. Pasados más de 90 s sin repetición o con un aumento superior al 25 % sobre la referencia se reinicia la serie. Se retienen 64 claves. El peso perceptivo de tipos conocidos tiene su propio mínimo de 0,45.
+
+Un canal recibe impulso si el producto de intensidad y peso alcanza 0,115. El incremento usa el margen hasta uno. El mantenimiento aplica decaimiento exponencial con tasa propia y factor 0,5 + recuperación, multiplicado por 1,7 durante el uso efectivo de Reposo. Una evaluación positiva reduce frustración y preocupación proporcionalmente. El ánimo integra una tendencia más lenta. La serie de 60 muestras se renueva aproximadamente cada tres segundos.
+
+En tests71, B compensa el margen disponible para distinguir habituación de saturación. C mide el miedo tras una alarma más intensa y a los 8 y 83 segundos. El vídeo usa alarmas manuales de otra magnitud. Los valores del ensayo controlado se identifican por separado. La habituación sigue causas discretas y carece de un modelo acústico continuo.

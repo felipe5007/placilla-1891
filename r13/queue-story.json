@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "Comer": 14394,
+    "Agua": 88
+  },
+  "byRegion": {
+    "Quinta": 3401,
+    "Refugio": 5017,
+    "Bodega": 4573,
+    "Posta": 1491
+  },
+  "metrics": {
+    "started": 552,
+    "departures": 552,
+    "arrivals": 552,
+    "returns": 258,
+    "interrupted": 0,
+    "recovered": 0,
+    "blocked": 0,
+    "weather": 37,
+    "influenced": 718,
+    "loads": 93,
+    "delivered": 93,
+    "units": 646,
+    "crossMeet": 324,
+    "messages": 781,
+    "relays": 262,
+    "pledges": 93,
+    "crossWork": 88,
+    "talks": 416,
+    "wait": 14482,
+    "attempts": 7093,
+    "failed": 24,
+    "completed": 6472,
+    "needs": 1551,
+    "transitions": 2720,
+    "physical": 1565,
+    "abstract": 4907,
+    "observed": 0,
+    "newsChoices": 117,
+    "checks": 8640
+  },
+  "faults": {
+    "Carga sin cupo Revisión": 24
+  }
+}

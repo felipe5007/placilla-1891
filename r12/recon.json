@@ -1,0 +1,50 @@
+{
+ "initial": "4e4e626e95596c20405048b8d9368907f318bb394aa254a71a31a8bc76436c58",
+ "final": "4e4e626e95596c20405048b8d9368907f318bb394aa254a71a31a8bc76436c58",
+ "independent": true,
+ "cuts": [
+  {
+   "id": 156,
+   "t": 4384,
+   "equal": true,
+   "source": "17e6e1012e075d22b88fa070c54037613e8f2b60e147e5a4219232cb577a50ee",
+   "replayed": "17e6e1012e075d22b88fa070c54037613e8f2b60e147e5a4219232cb577a50ee"
+  },
+  {
+   "id": 214,
+   "t": 5187,
+   "equal": true,
+   "source": "74fe61e79aa02f310c965dc4466c99fbc2e5d0a4c30e3c84677453cc5c6a4c4f",
+   "replayed": "74fe61e79aa02f310c965dc4466c99fbc2e5d0a4c30e3c84677453cc5c6a4c4f"
+  },
+  {
+   "id": 532,
+   "t": 15779,
+   "equal": true,
+   "source": "cef05d35c6f84d3a9e6466007183529b494311384485526633299771ef5932f4",
+   "replayed": "cef05d35c6f84d3a9e6466007183529b494311384485526633299771ef5932f4"
+  },
+  {
+   "id": 4260,
+   "t": 90939,
+   "equal": true,
+   "source": "cc7232c9611c8ab77eecdbe1c48374b608d6381eface302834c9fd836dfbdeed",
+   "replayed": "cc7232c9611c8ab77eecdbe1c48374b608d6381eface302834c9fd836dfbdeed"
+  }
+ ],
+ "rejected": true,
+ "rank": [
+  "R1316",
+  "A20",
+  "C18964",
+  "R2504",
+  "R12213",
+  "R2535",
+  "R6302",
+  "R7771",
+  "R4137",
+  "R8135",
+  "R1790",
+  "R5486"
+ ]
+}

@@ -1,0 +1,924 @@
+[
+ {
+  "id": "A1",
+  "type": "A",
+  "title": "Acondicionar el taller · Oficio de costurera",
+  "people": [
+   0
+  ],
+  "state": "Cerrada",
+  "first": {
+   "id": 1,
+   "at": 1,
+   "kind": "Agenda",
+   "text": "Acondicionar el taller · Oficio de costurera",
+   "from": null,
+   "peer": null,
+   "actor": 0,
+   "region": 0,
+   "x": -19.375,
+   "z": -17.8,
+   "previous": "Disponible",
+   "goal": null,
+   "needs": [
+    0.339,
+    0.511,
+    0.21,
+    0.652
+   ],
+   "mood": 0
+  },
+  "last": {
+   "id": 4260,
+   "at": 90939,
+   "kind": "Resultado",
+   "text": "Taller acondicionado",
+   "from": 1,
+   "peer": null,
+   "actor": 0,
+   "region": 0,
+   "x": -18.875,
+   "z": -14,
+   "previous": "Observar",
+   "goal": "Oficio",
+   "needs": [
+    0.474,
+    0.586,
+    0.115,
+    1
+   ],
+   "mood": 0.327,
+   "stock": {
+    "materialDisponible": 35
+   }
+  },
+  "seq": [
+   {
+    "id": 1,
+    "at": 1,
+    "kind": "Agenda",
+    "text": "Acondicionar el taller · Oficio de costurera",
+    "from": null,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -19.375,
+    "z": -17.8,
+    "previous": "Disponible",
+    "goal": null,
+    "needs": [
+     0.339,
+     0.511,
+     0.21,
+     0.652
+    ],
+    "mood": 0
+   },
+   {
+    "id": 156,
+    "at": 4384,
+    "kind": "Proyecto",
+    "text": "Primera faena con material",
+    "from": 1,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -18.875,
+    "z": -14,
+    "previous": "Disponible",
+    "goal": "Oficio",
+    "needs": [
+     0.444,
+     0.749,
+     0.273,
+     0.824
+    ],
+    "mood": 0.172,
+    "stock": {
+     "materialDisponible": 23
+    }
+   },
+   {
+    "id": 157,
+    "at": 4385,
+    "kind": "Aplazamiento",
+    "text": "Taller pendiente de hora o regreso",
+    "from": 1,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -18.875,
+    "z": -14,
+    "previous": "Oficio",
+    "goal": null,
+    "needs": [
+     0.444,
+     0.749,
+     0.273,
+     0.074
+    ],
+    "mood": 0.196
+   },
+   {
+    "id": 4260,
+    "at": 90939,
+    "kind": "Resultado",
+    "text": "Taller acondicionado",
+    "from": 1,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -18.875,
+    "z": -14,
+    "previous": "Observar",
+    "goal": "Oficio",
+    "needs": [
+     0.474,
+     0.586,
+     0.115,
+     1
+    ],
+    "mood": 0.327,
+    "stock": {
+     "materialDisponible": 35
+    }
+   }
+  ],
+  "depth": 1,
+  "links": 3,
+  "deferred": 1,
+  "names": [
+   "Rosa Araya"
+  ],
+  "regions": [
+   "Posta",
+   "Bodega",
+   "Quinta",
+   "Refugio"
+  ]
+ },
+ {
+  "id": "R532",
+  "type": "R",
+  "title": "Después de la ausencia",
+  "people": [
+   27,
+   59
+  ],
+  "state": "Abierta",
+  "first": {
+   "id": 532,
+   "at": 15779,
+   "kind": "Cooperación",
+   "text": "Recepción de 7 unidades con Guillermo Carvajal",
+   "from": null,
+   "peer": 59,
+   "actor": 27,
+   "region": 2,
+   "x": 16,
+   "z": 16,
+   "previous": "Oficio",
+   "goal": "Entrega",
+   "needs": [
+    0.187,
+    0.35,
+    0.379,
+    0.037
+   ],
+   "mood": 0.153,
+   "edge": {
+    "f": 0.09,
+    "trust": 0.57,
+    "mood": 0.153,
+    "social": 0.114
+   },
+   "cargo": {
+    "id": 22,
+    "g": "Revisión",
+    "n": 7,
+    "from": 1,
+    "to": 2,
+    "by": 27,
+    "at": 15518,
+    "arrival": 15779,
+    "helper": 59
+   },
+   "before": {
+    "f": 0,
+    "trust": null,
+    "mood": 0.106,
+    "social": 0.598
+   },
+   "words": "Diego Castro · Traigo la carga para Quinta.\nGuillermo Carvajal · Le ayudaré a contar las 7 unidades.",
+   "memory": "27-12"
+  },
+  "last": {
+   "id": 26910,
+   "at": 512677,
+   "kind": "Reencuentro",
+   "text": "Reencuentro con Diego Castro",
+   "from": 26845,
+   "peer": 27,
+   "actor": 59,
+   "region": 1,
+   "x": 16,
+   "z": -16,
+   "previous": "Agua",
+   "goal": "Conversar",
+   "needs": [
+    0.29,
+    0.07,
+    0.022,
+    1
+   ],
+   "mood": 0.187,
+   "edge": {
+    "f": 0.178,
+    "trust": 0.592,
+    "mood": 0.187,
+    "social": 0.129
+   },
+   "before": {
+    "f": 0.089,
+    "trust": 0.578,
+    "mood": 0.153,
+    "social": 0.681
+   },
+   "words": "Diego Castro · Me alegra verle de nuevo, Guillermo.\nGuillermo Carvajal · Me alegra verle de nuevo, Diego.",
+   "memory": "59-436"
+  },
+  "seq": [
+   {
+    "id": 532,
+    "at": 15779,
+    "kind": "Cooperación",
+    "text": "Recepción de 7 unidades con Guillermo Carvajal",
+    "from": null,
+    "peer": 59,
+    "actor": 27,
+    "region": 2,
+    "x": 16,
+    "z": 16,
+    "previous": "Oficio",
+    "goal": "Entrega",
+    "needs": [
+     0.187,
+     0.35,
+     0.379,
+     0.037
+    ],
+    "mood": 0.153,
+    "edge": {
+     "f": 0.09,
+     "trust": 0.57,
+     "mood": 0.153,
+     "social": 0.114
+    },
+    "cargo": {
+     "id": 22,
+     "g": "Revisión",
+     "n": 7,
+     "from": 1,
+     "to": 2,
+     "by": 27,
+     "at": 15518,
+     "arrival": 15779,
+     "helper": 59
+    },
+    "before": {
+     "f": 0,
+     "trust": null,
+     "mood": 0.106,
+     "social": 0.598
+    },
+    "words": "Diego Castro · Traigo la carga para Quinta.\nGuillermo Carvajal · Le ayudaré a contar las 7 unidades.",
+    "memory": "27-12"
+   },
+   {
+    "id": 533,
+    "at": 15779,
+    "kind": "Cooperación",
+    "text": "Recepción de 7 unidades con Diego Castro",
+    "from": null,
+    "peer": 27,
+    "actor": 59,
+    "region": 2,
+    "x": 16.77,
+    "z": 16.857,
+    "previous": "Oficio",
+    "goal": "Entrega",
+    "needs": [
+     0.331,
+     0.694,
+     0.35,
+     0.045
+    ],
+    "mood": 0.171,
+    "edge": {
+     "f": 0.098,
+     "trust": 0.564,
+     "mood": 0.171,
+     "social": 0.19
+    },
+    "cargo": {
+     "id": 22,
+     "g": "Revisión",
+     "n": 7,
+     "from": 1,
+     "to": 2,
+     "by": 27,
+     "at": 15518,
+     "arrival": 15779,
+     "helper": 59
+    },
+    "before": {
+     "f": 0,
+     "trust": null,
+     "mood": 0.115,
+     "social": 1
+    },
+    "message": {
+     "region": 1,
+     "g": "Revisión",
+     "at": 15518,
+     "ratio": 0.4583333333333333,
+     "path": [
+      27,
+      59
+     ],
+     "confidence": 0.86,
+     "expires": 29918,
+     "heard": 15779
+    },
+    "words": "Diego Castro · Traigo la carga para Quinta.\nGuillermo Carvajal · Le ayudaré a contar las 7 unidades.",
+    "memory": "59-8"
+   },
+   {
+    "id": 1865,
+    "at": 37136,
+    "kind": "Recuperación",
+    "text": "Preferencia por Guillermo Carvajal · peso 0.288",
+    "from": 532,
+    "peer": 59,
+    "actor": 27,
+    "region": 2,
+    "x": 16,
+    "z": 16,
+    "previous": "Agua",
+    "goal": null,
+    "needs": [
+     0.12,
+     0.037,
+     0.141,
+     0.163
+    ],
+    "mood": 0.378,
+    "edge": {
+     "f": 0.086,
+     "trust": 0.57,
+     "mood": 0.378,
+     "social": 0.618
+    },
+    "anchorUsed": 532
+   },
+   {
+    "id": 1866,
+    "at": 37136,
+    "kind": "Recuperación",
+    "text": "Preferencia por Diego Castro · peso 0.291",
+    "from": 533,
+    "peer": 27,
+    "actor": 59,
+    "region": 2,
+    "x": 17.45,
+    "z": 16.55,
+    "previous": "Observar",
+    "goal": "Observar",
+    "needs": [
+     0.23,
+     0.313,
+     0.133,
+     0.508
+    ],
+    "mood": 0.319,
+    "edge": {
+     "f": 0.093,
+     "trust": 0.564,
+     "mood": 0.319,
+     "social": 0.168
+    },
+    "anchorUsed": 533
+   },
+   {
+    "id": 1897,
+    "at": 37604,
+    "kind": "Encuentro",
+    "text": "Conversación con Guillermo Carvajal",
+    "from": 1865,
+    "peer": 59,
+    "actor": 27,
+    "region": 2,
+    "x": 16,
+    "z": 16,
+    "previous": "Agua",
+    "goal": "Conversar",
+    "needs": [
+     0.131,
+     0.063,
+     0.149,
+     0.185
+    ],
+    "mood": 0.341,
+    "edge": {
+     "f": 0.168,
+     "trust": 0.586,
+     "mood": 0.341,
+     "social": 0.125
+    },
+    "before": {
+     "f": 0.086,
+     "trust": 0.57,
+     "mood": 0.312,
+     "social": 0.657
+    },
+    "message": {
+     "region": 3,
+     "g": "Revisión",
+     "at": 33884,
+     "ratio": 0.2916666666666667,
+     "path": [
+      59,
+      27
+     ],
+     "confidence": 0.86,
+     "expires": 48284,
+     "heard": 37604
+    },
+    "words": "Diego Castro · Agradezco su ayuda con la carga.\nGuillermo Carvajal · La última vez vine de Refugio.",
+    "memory": "27-28"
+   },
+   {
+    "id": 1898,
+    "at": 37604,
+    "kind": "Memoria",
+    "text": "Agradezco su ayuda con la carga.",
+    "from": 532,
+    "peer": 59,
+    "actor": 27,
+    "region": 2,
+    "x": 16,
+    "z": 16,
+    "previous": "Agua",
+    "goal": "Conversar",
+    "needs": [
+     0.131,
+     0.063,
+     0.149,
+     0.185
+    ],
+    "mood": 0.341,
+    "edge": {
+     "f": 0.168,
+     "trust": 0.586,
+     "mood": 0.341,
+     "social": 0.125
+    }
+   },
+   {
+    "id": 1899,
+    "at": 37604,
+    "kind": "Encuentro",
+    "text": "Conversación con Diego Castro",
+    "from": 1866,
+    "peer": 27,
+    "actor": 59,
+    "region": 2,
+    "x": 17.45,
+    "z": 16.55,
+    "previous": "Observar",
+    "goal": "Conversar",
+    "needs": [
+     0.241,
+     0.338,
+     0.141,
+     0.539
+    ],
+    "mood": 0.344,
+    "edge": {
+     "f": 0.182,
+     "trust": 0.578,
+     "mood": 0.344,
+     "social": 0.041
+    },
+    "before": {
+     "f": 0.093,
+     "trust": 0.564,
+     "mood": 0.31,
+     "social": 0.216
+    },
+    "message": {
+     "region": 1,
+     "g": "Agua",
+     "at": 37108,
+     "ratio": 0.2545454545454545,
+     "path": [
+      27,
+      59
+     ],
+     "confidence": 0.86,
+     "expires": 51508,
+     "heard": 37604
+    },
+    "words": "Diego Castro · Agradezco su ayuda con la carga.\nGuillermo Carvajal · La última vez vine de Refugio.",
+    "memory": "59-29"
+   },
+   {
+    "id": 26845,
+    "at": 512196,
+    "kind": "Recuperación",
+    "text": "Preferencia por Diego Castro · peso 0.309",
+    "from": 1899,
+    "peer": 27,
+    "actor": 59,
+    "region": 1,
+    "x": 16,
+    "z": -16,
+    "previous": "Agua",
+    "goal": null,
+    "needs": [
+     0.279,
+     0.044,
+     0.011,
+     1
+    ],
+    "mood": 0.249,
+    "edge": {
+     "f": 0.089,
+     "trust": 0.578,
+     "mood": 0.249,
+     "social": 0.631
+    },
+    "anchorUsed": 1899
+   },
+   {
+    "id": 26846,
+    "at": 512196,
+    "kind": "Recuperación",
+    "text": "Preferencia por Guillermo Carvajal · peso 0.310",
+    "from": 1897,
+    "peer": 59,
+    "actor": 27,
+    "region": 1,
+    "x": 16.29,
+    "z": -15.45,
+    "previous": "Sueño",
+    "goal": "Observar",
+    "needs": [
+     0.287,
+     0.407,
+     0.012,
+     1
+    ],
+    "mood": 0.121,
+    "edge": {
+     "f": 0.083,
+     "trust": 0.586,
+     "mood": 0.121,
+     "social": 0.597
+    },
+    "anchorUsed": 1897
+   },
+   {
+    "id": 26909,
+    "at": 512677,
+    "kind": "Reencuentro",
+    "text": "Reencuentro con Guillermo Carvajal",
+    "from": 26846,
+    "peer": 59,
+    "actor": 27,
+    "region": 1,
+    "x": 16.29,
+    "z": -15.45,
+    "previous": "Sueño",
+    "goal": "Conversar",
+    "needs": [
+     0.299,
+     0.433,
+     0.022,
+     1
+    ],
+    "mood": 0.179,
+    "edge": {
+     "f": 0.166,
+     "trust": 0.602,
+     "mood": 0.179,
+     "social": 0.121
+    },
+    "before": {
+     "f": 0.083,
+     "trust": 0.586,
+     "mood": 0.149,
+     "social": 0.637
+    },
+    "message": {
+     "region": 2,
+     "g": "Comer",
+     "at": 512140,
+     "ratio": 0.3142857142857143,
+     "path": [
+      59,
+      27
+     ],
+     "confidence": 0.86,
+     "expires": 526540,
+     "heard": 512677
+    },
+    "words": "Diego Castro · Me alegra verle de nuevo, Guillermo.\nGuillermo Carvajal · Me alegra verle de nuevo, Diego.",
+    "memory": "27-386"
+   },
+   {
+    "id": 26910,
+    "at": 512677,
+    "kind": "Reencuentro",
+    "text": "Reencuentro con Diego Castro",
+    "from": 26845,
+    "peer": 27,
+    "actor": 59,
+    "region": 1,
+    "x": 16,
+    "z": -16,
+    "previous": "Agua",
+    "goal": "Conversar",
+    "needs": [
+     0.29,
+     0.07,
+     0.022,
+     1
+    ],
+    "mood": 0.187,
+    "edge": {
+     "f": 0.178,
+     "trust": 0.592,
+     "mood": 0.187,
+     "social": 0.129
+    },
+    "before": {
+     "f": 0.089,
+     "trust": 0.578,
+     "mood": 0.153,
+     "social": 0.681
+    },
+    "words": "Diego Castro · Me alegra verle de nuevo, Guillermo.\nGuillermo Carvajal · Me alegra verle de nuevo, Diego.",
+    "memory": "59-436"
+   }
+  ],
+  "depth": 4,
+  "links": 9,
+  "deferred": 2,
+  "names": [
+   "Diego Castro",
+   "Guillermo Carvajal"
+  ],
+  "regions": [
+   "Posta",
+   "Bodega",
+   "Quinta",
+   "Refugio"
+  ]
+ },
+ {
+  "id": "C214",
+  "type": "C",
+  "title": "La entrega 2 · 7 de Revisión",
+  "people": [
+   71,
+   69
+  ],
+  "state": "Cerrada",
+  "first": {
+   "id": 214,
+   "at": 5187,
+   "kind": "Cooperación",
+   "text": "Recepción de 7 unidades con Ricardo Ramos",
+   "from": null,
+   "peer": 71,
+   "actor": 69,
+   "region": 2,
+   "x": 16.64,
+   "z": 15.52,
+   "previous": "Comer",
+   "goal": "Entrega",
+   "needs": [
+    0.115,
+    0.771,
+    0.809,
+    0.125
+   ],
+   "mood": 0.34,
+   "edge": {
+    "f": 0.093,
+    "trust": 0.576,
+    "mood": 0.34,
+    "social": 0.181
+   },
+   "cargo": {
+    "id": 2,
+    "g": "Revisión",
+    "n": 7,
+    "from": 1,
+    "to": 2,
+    "by": 71,
+    "at": 4830,
+    "arrival": 5187,
+    "helper": 69
+   },
+   "before": {
+    "f": 0,
+    "trust": null,
+    "mood": 0.279,
+    "social": 0.955
+   },
+   "message": {
+    "region": 1,
+    "g": "Comer",
+    "at": 4830,
+    "ratio": 0.21428571428571427,
+    "path": [
+     71,
+     69
+    ],
+    "confidence": 0.86,
+    "expires": 19230,
+    "heard": 5187
+   },
+   "words": "Antonia Ramos · Le ayudaré a contar las 7 unidades.\nRicardo Ramos · Traigo la carga para Quinta.",
+   "memory": "69-3"
+  },
+  "last": {
+   "id": 215,
+   "at": 5187,
+   "kind": "Cooperación",
+   "text": "Recepción de 7 unidades con Antonia Ramos",
+   "from": null,
+   "peer": 69,
+   "actor": 71,
+   "region": 2,
+   "x": 16,
+   "z": 16,
+   "previous": "Oficio",
+   "goal": "Entrega",
+   "needs": [
+    0.543,
+    0.34,
+    0.329,
+    0.044
+   ],
+   "mood": 0.235,
+   "edge": {
+    "f": 0.077,
+    "trust": 0.558,
+    "mood": 0.235,
+    "social": 0.19
+   },
+   "cargo": {
+    "id": 2,
+    "g": "Revisión",
+    "n": 7,
+    "from": 1,
+    "to": 2,
+    "by": 71,
+    "at": 4830,
+    "arrival": 5187,
+    "helper": 69
+   },
+   "before": {
+    "f": 0,
+    "trust": null,
+    "mood": 0.197,
+    "social": 1
+   },
+   "words": "Antonia Ramos · Le ayudaré a contar las 7 unidades.\nRicardo Ramos · Traigo la carga para Quinta.",
+   "memory": "71-5"
+  },
+  "seq": [
+   {
+    "id": 214,
+    "at": 5187,
+    "kind": "Cooperación",
+    "text": "Recepción de 7 unidades con Ricardo Ramos",
+    "from": null,
+    "peer": 71,
+    "actor": 69,
+    "region": 2,
+    "x": 16.64,
+    "z": 15.52,
+    "previous": "Comer",
+    "goal": "Entrega",
+    "needs": [
+     0.115,
+     0.771,
+     0.809,
+     0.125
+    ],
+    "mood": 0.34,
+    "edge": {
+     "f": 0.093,
+     "trust": 0.576,
+     "mood": 0.34,
+     "social": 0.181
+    },
+    "cargo": {
+     "id": 2,
+     "g": "Revisión",
+     "n": 7,
+     "from": 1,
+     "to": 2,
+     "by": 71,
+     "at": 4830,
+     "arrival": 5187,
+     "helper": 69
+    },
+    "before": {
+     "f": 0,
+     "trust": null,
+     "mood": 0.279,
+     "social": 0.955
+    },
+    "message": {
+     "region": 1,
+     "g": "Comer",
+     "at": 4830,
+     "ratio": 0.21428571428571427,
+     "path": [
+      71,
+      69
+     ],
+     "confidence": 0.86,
+     "expires": 19230,
+     "heard": 5187
+    },
+    "words": "Antonia Ramos · Le ayudaré a contar las 7 unidades.\nRicardo Ramos · Traigo la carga para Quinta.",
+    "memory": "69-3"
+   },
+   {
+    "id": 215,
+    "at": 5187,
+    "kind": "Cooperación",
+    "text": "Recepción de 7 unidades con Antonia Ramos",
+    "from": null,
+    "peer": 69,
+    "actor": 71,
+    "region": 2,
+    "x": 16,
+    "z": 16,
+    "previous": "Oficio",
+    "goal": "Entrega",
+    "needs": [
+     0.543,
+     0.34,
+     0.329,
+     0.044
+    ],
+    "mood": 0.235,
+    "edge": {
+     "f": 0.077,
+     "trust": 0.558,
+     "mood": 0.235,
+     "social": 0.19
+    },
+    "cargo": {
+     "id": 2,
+     "g": "Revisión",
+     "n": 7,
+     "from": 1,
+     "to": 2,
+     "by": 71,
+     "at": 4830,
+     "arrival": 5187,
+     "helper": 69
+    },
+    "before": {
+     "f": 0,
+     "trust": null,
+     "mood": 0.197,
+     "social": 1
+    },
+    "words": "Antonia Ramos · Le ayudaré a contar las 7 unidades.\nRicardo Ramos · Traigo la carga para Quinta.",
+    "memory": "71-5"
+   }
+  ],
+  "depth": 0,
+  "links": 0,
+  "deferred": 0,
+  "names": [
+   "Ricardo Ramos",
+   "Antonia Ramos"
+  ],
+  "regions": [
+   "Posta",
+   "Bodega",
+   "Quinta",
+   "Refugio"
+  ]
+ }
+]

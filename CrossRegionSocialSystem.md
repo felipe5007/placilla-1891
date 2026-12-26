@@ -1,0 +1,9 @@
+# Relaciones e información
+
+Las relaciones siguen al individuo y se actualizan mediante HumanSocialSystem.record. El encuentro requiere disponibilidad, región común y distancia máxima de 2,55 m. Se debe completar el diálogo o la recepción conjunta. El motor conserva historial, confianza, afinidad, familiaridad, episodios y recuerdos compartidos. Un vínculo persiste aunque las personas residan en regiones diferentes.
+
+Los mensajes informan sobre existencias. Una observación procede de la presencia en la región. El aviso viaja con su emisor y se comunica presencialmente. Se conserva lugar, observador original, trayectoria sin repetir receptores, instante de observación, recepción y vigencia. La validez es de 450 s de escenario, con certeza multiplicada por 0,86 por salto y una ruta máxima de cuatro personas. Un dato más antiguo no reemplaza otro más reciente. El destinatario puede cambiar su próxima decisión de búsqueda o suministro. El contador de mensajes incluye transferencias directas. Reenvíos exige al menos un intermediario.
+
+Cuando una persona llega con carga puede solicitar apoyo, esperar o atender una necesidad sin soltar el lote. Un ayudante local se aproxima si tiene disponibilidad, visibilidad y disposición suficiente. La recepción dura siete segundos. La entrega es el compromiso conjunto comprobado. Las visitas y las búsquedas no disponen de la misma garantía ante una replanificación.
+
+Los círculos se calculan a partir de tríos con al menos dos interacciones por par en el historial y último contacto en la ventana de 1.800 s. Se examinan hasta seis vínculos fuertes por candidato de ID superior. Es una selección de coincidencias recurrentes, no una frontera social fija. La red de la jornada se vuelve muy densa. El parámetro de contacto no está calibrado con evidencia histórica. La vista territorial no reproduce todas las capacidades de equipos de seis ni los diálogos completos de Sociedad 5.1.

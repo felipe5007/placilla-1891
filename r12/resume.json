@@ -1,0 +1,155 @@
+{
+ "initial": "973b2b1de024be993db723342ad54025397407aeedfe843f36dd81443b8cc145",
+ "equal": true,
+ "final": "3f9cc69ce469e016deb7f0897d50f511ed7990c68de83cbc6cab3ff7f3a7af58",
+ "copy": "3f9cc69ce469e016deb7f0897d50f511ed7990c68de83cbc6cab3ff7f3a7af58",
+ "story": {
+  "id": "A1",
+  "type": "A",
+  "title": "Acondicionar el taller · Oficio de costurera",
+  "people": [
+   0
+  ],
+  "state": "Cerrada",
+  "first": {
+   "id": 1,
+   "at": 1,
+   "kind": "Agenda",
+   "text": "Acondicionar el taller · Oficio de costurera",
+   "from": null,
+   "peer": null,
+   "actor": 0,
+   "region": 0,
+   "x": -19.375,
+   "z": -17.8,
+   "previous": "Disponible",
+   "goal": null,
+   "needs": [
+    0.339,
+    0.511,
+    0.21,
+    0.652
+   ],
+   "mood": 0
+  },
+  "last": {
+   "id": 4260,
+   "at": 90939,
+   "kind": "Resultado",
+   "text": "Taller acondicionado",
+   "from": 1,
+   "peer": null,
+   "actor": 0,
+   "region": 0,
+   "x": -18.875,
+   "z": -14,
+   "previous": "Observar",
+   "goal": "Oficio",
+   "needs": [
+    0.474,
+    0.586,
+    0.115,
+    1
+   ],
+   "mood": 0.327,
+   "stock": {
+    "materialDisponible": 35
+   }
+  },
+  "seq": [
+   {
+    "id": 1,
+    "at": 1,
+    "kind": "Agenda",
+    "text": "Acondicionar el taller · Oficio de costurera",
+    "from": null,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -19.375,
+    "z": -17.8,
+    "previous": "Disponible",
+    "goal": null,
+    "needs": [
+     0.339,
+     0.511,
+     0.21,
+     0.652
+    ],
+    "mood": 0
+   },
+   {
+    "id": 156,
+    "at": 4384,
+    "kind": "Proyecto",
+    "text": "Primera faena con material",
+    "from": 1,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -18.875,
+    "z": -14,
+    "previous": "Disponible",
+    "goal": "Oficio",
+    "needs": [
+     0.444,
+     0.749,
+     0.273,
+     0.824
+    ],
+    "mood": 0.172,
+    "stock": {
+     "materialDisponible": 23
+    }
+   },
+   {
+    "id": 157,
+    "at": 4385,
+    "kind": "Aplazamiento",
+    "text": "Taller pendiente de hora o regreso",
+    "from": 1,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -18.875,
+    "z": -14,
+    "previous": "Oficio",
+    "goal": null,
+    "needs": [
+     0.444,
+     0.749,
+     0.273,
+     0.074
+    ],
+    "mood": 0.196
+   },
+   {
+    "id": 4260,
+    "at": 90939,
+    "kind": "Resultado",
+    "text": "Taller acondicionado",
+    "from": 1,
+    "peer": null,
+    "actor": 0,
+    "region": 0,
+    "x": -18.875,
+    "z": -14,
+    "previous": "Observar",
+    "goal": "Oficio",
+    "needs": [
+     0.474,
+     0.586,
+     0.115,
+     1
+    ],
+    "mood": 0.327,
+    "stock": {
+     "materialDisponible": 35
+    }
+   }
+  ],
+  "depth": 1,
+  "links": 3,
+  "deferred": 1
+ }
+}

@@ -1,0 +1,19 @@
+Agua Inés Lillo 1 60 use 77 false -1.9541970518307963 -21 -19
+Cocina José Farías 6 60 roam 3158 false 0.27 -12.2 -17.45
+Reposo Marcos Carvajal 26 60 roam 1172 true 0 13.13 -21.85
+Conversar Eusebio Soto 3 60 pair 495 false 0 -15.325 -17.8
+Ordenar Jacinta Reyes 85 1200 roam 1521 true 0 -16.41 10.15
+4740 roam Oficio 18.9 -10.4 undefined
+4800 roam Oficio 18.9 -10.4 undefined
+3 Ordenar 5024
+4830 journey Transporte 18.9 -10.4 2
+4860 journey Transporte 15.6 6.1 2
+4920 unload Descarga 16.0 16.0 2
+4980 pair Entrega 16.0 16.0 2
+5040 pair Entrega 16.0 16.0 2
+5100 pair Entrega 16.0 16.0 2
+5160 pair Entrega 16.0 16.0 2
+5187 idle null 16.0 16.0 undefined
+5220 roam Ordenar 18.9 10.2 undefined
+5280 roam Ordenar 18.9 10.2 undefined
+0 Sueño 80865

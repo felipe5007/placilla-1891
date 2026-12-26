@@ -1,0 +1,7 @@
+# Clima y persistencia ambiental
+
+El reloj funcional comienza a las ocho. La hora de iluminación corresponde al tiempo acumulado más el desfase definido en el inspector, módulo 24. El control de hora no cambia fechas de eventos, vencimientos, recepciones ni duración de viajes. Pausa detiene el reloj. Los ajustes manuales cambian condiciones sin hacer avanzar la humedad acumulada.
+
+El cielo automático usa una fase reproducible por tiempo y semilla, nubosidad, viento y lluvia derivados, humedad relativa, iluminación solar y temperatura aproximada. La visibilidad cae con la lluvia, la humedad alta y la falta de luz. El índice de humedad superficial integra precipitación y secado dependiente del viento, la humedad y la iluminación. Persiste después de llover. El camino usa la media de ambos extremos para velocidad. El sombreado del suelo general usa el primer sector como aproximación. Cada región conserva su humedad propia.
+
+La intemperie incrementa el coste de fatiga y el atractivo del reposo cubierto. La temperatura alta incrementa la sed. El estado del suelo cambia el paso local. La visibilidad reduce el alcance de convocatoria de un ayudante. Los cuerpos modulan tensión, brazos y postura. El sol modifica color e intensidad, con luminarias nocturnas y sombras de contacto simplificadas. La animación de lluvia es ilustrativa. No hay meteorología física, hidratación clínica, inundaciones, sombras solares exactas ni reconstrucción del clima del combate.

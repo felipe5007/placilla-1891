@@ -1,0 +1,7 @@
+# Territorio · valle y alturas
+
+F3 y F4 sitúan el conflicto en las alturas de Placilla y el valle de Peñuelas. F9 sólo permite identificar un plano atribuido a Francisco Garnham y Luis S. Fitau. La fecha del combate no establece la de publicación. Sin original legible no se conocen orientación, escala, deformación, errores o puntos de control. El norte gráfico no se presenta como norte geográfico. El corte ferroviario mencionado en F3 no se ha ubicado en la malla.
+
+Una unidad se interpreta como un metro local. Centros separados 32 m o unos 45,25 m en diagonal. Seis conexiones de 2,92 m de ancho visual, con pendiente de extremo a extremo. La base de velocidad antes de pendiente, personalidad y clima varía según visibilidad y alcanza 1,39 m/s. El carro multiplica el avance por 0,87. Los recorridos locales parten de las posiciones persistentes. No hay relación de compresión conocida con distancias históricas. Casas de unos 8 por 5 m y alero próximo a 3 m. El aforo lógico de descanso es alto para la superficie y hay posibles intersecciones.
+
+Los corredores, matas y pastos se distribuyen proceduralmente. F8 es una descripción contemporánea. Los volúmenes sugieren masas esclerófilas y matorral sin identificar ejemplares botánicos ni reconstruir el estrato de 1891. Los cambios de humedad afectan el terreno, sin fenología estacional. La fachada y el tejado se ocultan al centrar el interior. El acceso a los puntos de descanso pasa por un umbral. Las paredes carecen de navegación general de colisión. La iluminación ambiental sigue siendo simplificada.

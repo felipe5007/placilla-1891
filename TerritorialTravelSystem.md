@@ -1,0 +1,9 @@
+# Viajes territoriales
+
+Los cuatro centros ocupan las esquinas de un cuadrado de 32 m de lado en el terreno compartido. Hay cuatro caminos laterales y dos diagonales. Son segmentos directos y bidireccionales. La pendiente se estima con Ground.h y el paso se valida con NavigationSystem.passable. Los laterales admiten seis viajeros y las diagonales tres. En 48 hay dos regiones, en 96 hay cuatro. Los controles pequeños también permiten un único sector.
+
+Las opciones consideran familiaridad, necesidad de explorar, conocimiento de carencias, deber, recuerdos, disponibilidad, clima y demora. Los destinos familiares favorecen el regreso. Se puede visitar una región donde reside alguien conocido. No se asegura que esté presente. La asignación de un trayecto no cambia la ubicación inmediatamente. Hay aproximación al punto de salida, espera por plaza, tránsito, llegada y recuperación. Una aproximación aún cuenta en origen. Durante el cruce la persona deja de contarse en ambos extremos. Un cierre conserva progreso y carga y la apertura permite reanudar. No existe todavía desvío por varios tramos si el camino ya está interrumpido.
+
+La velocidad se calcula con visibilidad, viento, pendiente, humedad y ritmo individual. La carga aplica un factor 0,87. La interpolación lateral separa parcialmente a los caminantes. La lógica avanza a un segundo y la cámara interpola entre posiciones, con un retraso visual de hasta un paso. La marcha y la cinemática inversa usan HumanMotionSystem. No hay evasión continua entre todos los cuerpos ni exclusión mutua en los cruces. Puede haber superposiciones.
+
+La mudanza se habilita en Configurar ensayo. Requiere cuatro visitas, autonomía superior a 0,56, ausencia de responsabilidades familiares marcadas, saldo de agua suficiente y un vínculo local recurrente. Se modifica home sin reescribir family ni work. Estos dos últimos parten del lugar de origen del ensayo. La mudanza no mueve la vivienda ni simula un mercado de trabajo.

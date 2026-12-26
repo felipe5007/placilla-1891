@@ -1,0 +1,52 @@
+APPEARANCE RESTORE PASS
+{
+  results: [
+    [ 0, 'help', 4 ],  [ 0, 'call', 4 ],
+    [ 0, 'leave', 4 ], [ 1, 'help', 4 ],
+    [ 1, 'call', 4 ],  [ 1, 'leave', 4 ],
+    [ 2, 'help', 4 ],  [ 2, 'call', 4 ],
+    [ 2, 'leave', 4 ], [ 3, 'help', 4 ],
+    [ 3, 'call', 4 ],  [ 3, 'leave', 4 ],
+    [ 4, 'help', 4 ],  [ 4, 'call', 4 ],
+    [ 4, 'leave', 4 ]
+  ],
+  physical: {
+    reached: [
+      { name: 'Fogata', steps: 16 },
+      { name: 'Corral', steps: 25 },
+      { name: 'Quebrada', steps: 48 },
+      { name: 'Mirador', steps: 59 }
+    ],
+    stopsSeen: 4,
+    types: {
+      'árbol': 140,
+      roca: 546,
+      objeto: 14,
+      carpa: 144,
+      corredor: 8,
+      edificio: 147,
+      cerco: 172,
+      barril: 10,
+      sacos: 5,
+      mesa: 10,
+      corral: 102,
+      bebedero: 3,
+      fogata: 1,
+      campamento: 22
+    },
+    samples: 8310,
+    jumps: 0,
+    maxGap: 1.1901965413230187e-8,
+    flightSamples: 1,
+    elevation: 0.8971623238250199,
+    avoided: true
+  },
+  checks: {
+    samples: 24964,
+    reference: 31790295,
+    indexed: 23745,
+    obstacles: 1327,
+    signals: 1,
+    sceneCount: 144
+  }
+}

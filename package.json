@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "three": "^0.160.1"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "npm run build && node motionTest.cjs && node exercise.cjs && node humanChecks.cjs && node paths.cjs && node labtest.cjs && node suite.cjs"
+  }
+}

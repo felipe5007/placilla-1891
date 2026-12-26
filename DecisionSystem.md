@@ -1,0 +1,7 @@
+# Decisión, compromiso y diálogo · 0.6.1
+
+La utilidad combina las nueve necesidades, rasgos precalculados por identidad, distancia, esfuerzo, espera estimada y antigüedad del recuerdo. Cada segundo previsto de espera cuesta 0,064 hasta 1,63. La espera conocida decae y se vuelve incierta a los 35 s. La fiabilidad se aproxima con penalizaciones por antigüedad, retirada y reintento. No se estima una probabilidad estadística calibrada.
+
+Se decide al quedar libre. Hay un compromiso inicial de 1,2 s frente a estímulos, salvo retirada física o cancelación manual. En fila la primera revisión se programa a los 3 s y las siguientes cada 2,4 s, condicionadas por el escaneo. Se protege el primer turno. El resto puede abandonar por una ventaja superior a 0,28 sobre el valor ajustado por puesto. Se favorece retomar el objetivo guardado con 0,11. Solo se guarda una intención. La seguridad, el auxilio y la necesidad crítica tienen reglas explícitas. Durante el manejo de un objeto el cierre puede esperar al final del movimiento.
+
+El interlocutor disponible anuncia su disposición. La invitación requiere percepción, cercanía y ausencia de otra interacción. La aceptación enlaza ambos agentes. El segundo espera, ambos se orientan y alternan cada dos segundos. Al terminar a menos de 1,8 m, transfieren hechos desconocidos o que mejoran un recuerdo en más de 12 s, conservando la fecha. shared cuenta hechos copiados. Si se interrumpe, se liberan ambos. Las frases son fijas. Las breves charlas de fila reducen necesidad social y carecen de este protocolo de intercambio.

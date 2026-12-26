@@ -1,0 +1,744 @@
+
+# PLACILLA 1891 — V0.13
+## Cinematic & Visual Realism System
+### Human Digital Characters & Immersive Historical World
+
+Desarrolla la V0.13 utilizando exclusivamente como base las fuentes funcionales de PLACILLA 1891 V0.12.
+
+Actúa como un equipo especializado en personajes digitales, anatomía humana, animación tridimensional, biomecánica, dirección artística, cinematografía, reconstrucción histórica y optimización gráfica de videojuegos.
+
+El objetivo de esta versión es conseguir una transformación visual sustancial del simulador, acercándolo progresivamente a una experiencia cinematográfica histórica convincente.
+
+No quiero agregar únicamente efectos gráficos, filtros de color o mejoras superficiales.
+
+Quiero que los personajes existentes comiencen a parecer seres humanos reales y que su inteligencia, personalidad, emociones e historia puedan percibirse mediante su comportamiento visible.
+
+## 1. Conservación del núcleo funcional
+
+Mantén intacta la V0.12 y conserva:
+
+- Three.js.
+- Las 96 identidades persistentes.
+- Las 84 figuras ambientales.
+- Las cuatro regiones conectadas.
+- Las cinco perspectivas narrativas.
+- Las quince combinaciones de campaña.
+- Human Cognitive System.
+- Human Psychology System.
+- Human Social System.
+- Human Life Atlas.
+- Story Atlas.
+- Story Director.
+- Causal Event System.
+- Los sistemas territoriales y de abastecimiento.
+- Los niveles de simulación adaptativa.
+- La persistencia de partidas.
+- Los laboratorios anteriores.
+- La documentación histórica.
+
+No sustituyas el simulador por una demostración gráfica independiente.
+
+Las mejoras visuales deberán funcionar dentro del mundo autónomo existente.
+
+## 2. Auditoría gráfica inicial
+
+Antes de modificar los personajes, inspecciona detalladamente la compilación V0.12.
+
+Evalúa:
+
+- Calidad geométrica de las mallas.
+- Proporciones anatómicas.
+- Siluetas humanas.
+- Deformaciones esqueléticas.
+- Rigidez facial.
+- Movimiento de extremidades.
+- Posturas.
+- Contacto con superficies.
+- Intersecciones corporales.
+- Apariencia de la piel.
+- Cabello y vello facial.
+- Calidad de las prendas.
+- Iluminación.
+- Texturas.
+- Sombras.
+- Materiales.
+- Calidad de los espacios interiores.
+- Comportamiento de la cámara.
+- Coste gráfico de cada componente.
+
+Captura imágenes comparables desde el motor utilizando posiciones de cámara, personajes y condiciones ambientales reproducibles.
+
+Estas capturas serán la referencia visual de la actualización.
+
+## 3. Evaluación de la arquitectura humana
+
+Analiza tres posibilidades:
+
+A. Perfeccionar las mallas humanas procedurales existentes.
+
+B. Incorporar modelos humanos riggeados mediante glTF o GLB.
+
+C. Implementar una arquitectura híbrida que combine modelos base, variaciones paramétricas y los sistemas de identidad existentes.
+
+Evalúa cada alternativa considerando:
+
+- Realismo alcanzable.
+- Compatibilidad con Three.js.
+- Compatibilidad con las animaciones existentes.
+- Licencias de los recursos.
+- Consumo de memoria.
+- Rendimiento.
+- Diferenciación de 96 identidades.
+- Modularidad de vestimenta.
+- Expresiones faciales.
+- Reconstrucción reproducible del proyecto.
+
+Puedes ampliar o reemplazar experimentalmente el esqueleto actual si demuestras que resulta necesario, pero deberás conservar la compatibilidad funcional de todas las animaciones y actividades existentes.
+
+No declares que existen recursos externos disponibles si no has podido obtenerlos y comprobar su licencia.
+
+## 4. Human Anatomy System 2.0
+
+Mejora sustancialmente la anatomía humana.
+
+Trabaja sobre:
+
+- Cráneo.
+- Cuello.
+- Hombros.
+- Caja torácica.
+- Columna vertebral.
+- Abdomen.
+- Pelvis.
+- Codos.
+- Antebrazos.
+- Muñecas.
+- Manos.
+- Dedos.
+- Muslos.
+- Rodillas.
+- Tobillos.
+- Pies.
+
+La anatomía deberá respetar proporciones humanas coherentes.
+
+Elimina la percepción de cuerpos construidos mediante primitivas geométricas independientes.
+
+Las articulaciones deberán deformarse naturalmente durante el movimiento.
+
+Incluye diversidad corporal mediante:
+
+- Estatura.
+- Complexión.
+- Edad aparente.
+- Distribución corporal.
+- Proporciones faciales.
+- Postura habitual.
+- Rasgos hereditarios ficticios.
+
+Evita caricaturas y exageraciones anatómicas.
+
+## 5. Digital Human Face System
+
+Desarrolla una nueva arquitectura facial.
+
+Incluye:
+
+- Párpados superiores e inferiores.
+- Globos oculares independientes.
+- Iris.
+- Pupilas.
+- Cejas.
+- Nariz anatómicamente coherente.
+- Pómulos.
+- Labios.
+- Mandíbula.
+- Mentón.
+- Orejas.
+- Arrugas.
+- Asimetrías naturales.
+- Cabello.
+- Bigotes y barbas.
+
+Cada personaje deberá conservar su identidad al cambiar de iluminación, vestimenta, expresión o nivel de detalle.
+
+Evalúa el uso de morph targets, blend shapes y deformaciones esqueléticas faciales.
+
+No utilices únicamente cambios de color para representar emociones.
+
+## 6. Facial Expression System
+
+Vincula las expresiones faciales con Human Psychology System.
+
+Representa de manera gradual:
+
+- Neutralidad.
+- Atención.
+- Alegría.
+- Preocupación.
+- Tristeza.
+- Incomodidad.
+- Sorpresa.
+- Miedo simulado.
+- Cansancio.
+- Alivio.
+- Desconfianza.
+- Concentración.
+
+Permite combinaciones de expresiones.
+
+Incorpora transiciones graduales, intensidad variable y diferencias individuales.
+
+Las expresiones deberán corresponder a estados internos del modelo o al contexto inmediato.
+
+No conviertas el rostro en un indicador rígido que revele automáticamente todas las variables psicológicas.
+
+## 7. Human Gaze & Attention System
+
+Desarrolla un sistema de mirada natural.
+
+Incluye:
+
+- Movimiento independiente de ojos.
+- Coordinación entre ojos y cabeza.
+- Atención hacia interlocutores.
+- Miradas hacia objetos relevantes.
+- Seguimiento visual.
+- Parpadeo variable.
+- Microsacadas.
+- Cambios de atención.
+- Miradas hacia estímulos próximos.
+- Pérdida de atención.
+- Contacto visual intermitente.
+
+Evita que los NPC miren permanentemente al centro de la cámara o mantengan contacto visual artificial durante toda una conversación.
+
+La mirada deberá relacionarse con el sistema de percepción existente.
+
+## 8. Psychological Body Language System
+
+Este componente es prioritario.
+
+Utiliza las variables psicológicas y cognitivas existentes para modificar:
+
+- Postura.
+- Velocidad de desplazamiento.
+- Longitud de zancada.
+- Movimiento de hombros.
+- Posición de brazos.
+- Posición de manos.
+- Respiración.
+- Tensión corporal.
+- Orientación de cabeza.
+- Distancia interpersonal.
+- Gesticulación.
+- Frecuencia de movimientos.
+- Inclinación del tronco.
+
+Diseña distintas manifestaciones posibles para un mismo estado.
+
+Un personaje cansado no deberá comportarse visualmente igual a otro que se encuentra preocupado, concentrado o tranquilo.
+
+La personalidad deberá intervenir en la forma de expresar los estados internos.
+
+No presentes estas reglas computacionales como una reproducción científicamente validada de la psicología humana.
+
+## 9. Human Motion System 3.0
+
+Perfecciona la locomoción y las transiciones de movimiento.
+
+Trabaja sobre:
+
+- Marcha lenta.
+- Marcha normal.
+- Marcha rápida.
+- Carrera.
+- Aceleración.
+- Frenado.
+- Cambios de dirección.
+- Ascenso y descenso.
+- Desplazamiento en espacios estrechos.
+- Movimiento con carga.
+- Posturas de descanso.
+- Incorporación.
+- Sentarse.
+- Agacharse.
+- Arrodillarse.
+- Alcanzar objetos.
+
+Implementa mezclas de animaciones coherentes.
+
+Reduce:
+
+- Deslizamiento de pies.
+- Cambios bruscos de altura.
+- Movimientos robóticos.
+- Giros instantáneos.
+- Intersecciones entre extremidades.
+- Balanceo exagerado.
+- Transiciones abruptas entre actividades.
+
+Mejora Foot IK y las soluciones de cinemática inversa.
+
+## 10. Human Physical Interaction System
+
+Los personajes deberán interactuar físicamente con su entorno de manera convincente.
+
+Prioriza:
+
+- Sentarse en bancos.
+- Descansar en camas.
+- Abrir y cerrar puertas.
+- Beber de recipientes.
+- Manipular utensilios.
+- Preparar alimentos.
+- Transportar materiales.
+- Depositar cargas.
+- Recibir objetos.
+- Utilizar mesas de trabajo.
+- Interactuar con vestimenta y bolsos.
+- Apoyarse sobre superficies.
+
+Los objetos deberán mantener continuidad física durante la actividad.
+
+Diferencia entre una interacción funcional comprobada y una animación visual aproximada.
+
+No simules una entrega únicamente haciendo desaparecer un objeto y aparecer otro sin relación con el inventario.
+
+## 11. Hand & Finger Animation System
+
+Perfecciona la coordinación manual.
+
+Incluye:
+
+- Apertura y cierre de manos.
+- Agarre de recipientes.
+- Agarre de herramientas.
+- Manipulación bimanual.
+- Contacto con objetos.
+- Orientación de muñeca.
+- Adaptación de dedos.
+- Señalamiento.
+- Gestos conversacionales.
+- Movimiento de manos en reposo.
+
+Prioriza restricciones cinemáticas con resultados estables antes de incorporar simulaciones físicas demasiado costosas.
+
+Verifica las intersecciones visibles entre dedos, objetos y manos.
+
+## 12. Historical Clothing System 2.0
+
+Reconstruye la vestimenta utilizando referencias históricas verificables.
+
+Amplía:
+
+- Camisas.
+- Pantalones.
+- Faldas.
+- Delantales.
+- Chaquetas.
+- Chalecos.
+- Mantas.
+- Sombreros.
+- Calzado.
+- Bolsos.
+- Prendas de trabajo.
+
+Diferencia ocupaciones, condiciones económicas y actividades.
+
+Cada prenda deberá considerar:
+
+- Material.
+- Espesor aparente.
+- Pliegues.
+- Desgaste.
+- Suciedad contextual.
+- Variaciones cromáticas.
+- Ajuste corporal.
+- Movimiento.
+- Humedad ambiental.
+- Intersecciones.
+
+Evalúa sistemas de deformación de prendas, huesos adicionales y movimiento secundario.
+
+No implementes simulación textil completa para todos los NPC si compromete gravemente el rendimiento.
+
+Clasifica los diseños como documentados, interpretativos o experimentales.
+
+## 13. Human Material System
+
+Mejora los materiales corporales y textiles.
+
+Utiliza, cuando resulte técnicamente viable:
+
+- Materiales PBR.
+- Mapas de color.
+- Normal maps.
+- Roughness maps.
+- Ambient occlusion.
+- Variaciones de piel.
+- Detalles superficiales.
+- Materiales textiles.
+- Respuesta coherente a la iluminación.
+
+Evita superficies humanas con apariencia plástica, metálica o excesivamente brillante.
+
+Los detalles de piel deberán apreciarse en primeros planos sin generar un coste innecesario para los personajes distantes.
+
+## 14. Environmental Visual Reconstruction
+
+Perfecciona los escenarios existentes.
+
+Incluye:
+
+- Muros de adobe.
+- Madera envejecida.
+- Techumbres.
+- Caminos.
+- Tierra.
+- Piedras.
+- Vegetación.
+- Herramientas.
+- Recipientes.
+- Mobiliario.
+- Talleres.
+- Viviendas.
+- Bodegas.
+- Espacios interiores.
+- Transiciones interior-exterior.
+
+Añade detalles funcionales y evita objetos decorativos modernos o anacrónicos.
+
+Mantén la reconstrucción territorial identificada como interpretativa mientras no exista evidencia cartográfica suficiente.
+
+## 15. Cinematic Lighting System
+
+Desarrolla una iluminación natural y cinematográfica.
+
+Incluye configuraciones para:
+
+- Amanecer.
+- Mañana.
+- Mediodía.
+- Tarde.
+- Atardecer.
+- Noche.
+- Cielo cubierto.
+- Lluvia.
+- Interiores iluminados naturalmente.
+- Iluminación mediante fuentes históricamente plausibles.
+
+Evalúa:
+
+- Iluminación ambiental.
+- Sombras suaves.
+- Profundidad atmosférica.
+- Tone mapping.
+- Exposición.
+- Reflejos.
+- Contraste.
+- Oclusión ambiental.
+- Profundidad de campo.
+
+Los efectos deberán ser regulables y no ocultar artificialmente los defectos geométricos de los personajes.
+
+## 16. Natural Conversation Performance System
+
+Transforma las conversaciones existentes en actuaciones humanas visibles.
+
+Incorpora:
+
+- Orientación hacia interlocutores.
+- Cambios de mirada.
+- Escucha visual.
+- Asentimientos.
+- Gestos de manos.
+- Movimientos faciales.
+- Apertura mandibular.
+- Cambios posturales.
+- Pausas.
+- Reacciones no verbales.
+- Diferencias entre hablante y oyente.
+
+Sincroniza los movimientos con los estados conversacionales existentes.
+
+Si se utiliza voz, identifica claramente las voces generadas y sus limitaciones.
+
+Los subtítulos deberán estar disponibles siempre.
+
+La experiencia completa deberá poder comprenderse sin sonido.
+
+## 17. Cinematic Director 2.0
+
+Perfecciona el director cinematográfico de V0.12.
+
+Implementa:
+
+- Evaluación de visibilidad del personaje.
+- Detección de oclusiones.
+- Colisiones de cámara.
+- Composición automática.
+- Seguimiento suave.
+- Encuadres de conversación.
+- Planos de reacción.
+- Planos ambientales.
+- Transiciones naturales.
+- Continuidad de dirección visual.
+- Ajuste del campo de visión.
+- Control manual.
+
+Evalúa varias posiciones posibles antes de seleccionar un plano.
+
+Evita paredes atravesadas, personajes cortados accidentalmente y mobiliario que bloquee completamente la imagen.
+
+La dirección cinematográfica no deberá alterar ningún acontecimiento del mundo autónomo.
+
+## 18. Participant Avatar Experimental
+
+Evalúa la incorporación de un avatar físico para el jugador.
+
+El avatar deberá utilizar los mismos principios anatómicos y de movimiento que los NPC.
+
+En primera persona, permite observar manos y cuerpo cuando corresponda.
+
+En tercera persona, conserva la representación completa.
+
+Su presencia deberá distinguirse del modo observador invisible.
+
+Implementa interacciones básicas compatibles con la simulación existente.
+
+Si la incorporación introduce regresiones importantes, conserva esta funcionalidad como experimental.
+
+## 19. Digital Human Studio
+
+Desarrolla un laboratorio dedicado exclusivamente al realismo humano.
+
+Incluye:
+
+- Selección de los 96 personajes.
+- Inspección facial.
+- Cámara orbital.
+- Comparación V0.12 y V0.13.
+- Inspección anatómica.
+- Visualización del esqueleto.
+- Control de expresiones.
+- Control de mirada.
+- Pruebas de locomoción.
+- Pruebas de manos.
+- Pruebas de prendas.
+- Pruebas de iluminación.
+- Visualización de niveles de detalle.
+- Comparación de estados psicológicos.
+- Inspección de materiales.
+
+Permite comparar las versiones desde posiciones y condiciones equivalentes.
+
+## 20. Campamento Vivo 10.0 — Human Cinematic Experience
+
+Integra las mejoras en una nueva modalidad del mundo autónomo.
+
+El usuario deberá poder:
+
+- Seguir a cualquiera de los 96 habitantes.
+- Observar sus expresiones.
+- Acompañar sus actividades.
+- Presenciar conversaciones.
+- Entrar en viviendas.
+- Recorrer las regiones.
+- Observar interacciones físicas.
+- Activar el modo documental.
+- Consultar historias emergentes.
+- Activar y desactivar la dirección cinematográfica.
+
+Las actividades mostradas deberán proceder de la simulación funcional.
+
+No conviertas esta modalidad en una secuencia de animaciones preestablecidas.
+
+## 21. Niveles de detalle adaptativos
+
+Desarrolla niveles visuales diferenciados:
+
+### LOD 0 — Cinematográfico
+
+Personaje próximo o protagonista de un plano de detalle.
+
+### LOD 1 — Interacción
+
+Personajes cercanos al jugador.
+
+### LOD 2 — Ambiental
+
+Personajes visibles a distancia media.
+
+### LOD 3 — Distante
+
+Representaciones simplificadas.
+
+### LOD 4 — Fuera de cámara
+
+Simulación funcional sin evaluaciones gráficas innecesarias.
+
+Los cambios de nivel no deberán alterar identidades, recuerdos, relaciones ni decisiones.
+
+Evalúa instancing, reutilización de materiales, reducción de evaluaciones esqueléticas, texturas compartidas y presupuestos gráficos por personaje.
+
+## 22. Perfiles gráficos
+
+Implementa cuatro perfiles experimentales:
+
+- Rendimiento.
+- Equilibrado.
+- Alta calidad.
+- Cinematográfico.
+
+Cada perfil deberá modificar parámetros visuales reales.
+
+Conserva la equivalencia de la simulación autónoma entre configuraciones gráficas.
+
+No establezcas objetivos de FPS como resultados comprobados hasta medirlos sobre hardware real.
+
+## 23. Experimentos visuales obligatorios
+
+A. Retrato comparativo de seis personajes.
+
+B. Galería de doce identidades diferenciadas.
+
+C. Conversación autónoma con movimientos faciales y corporales.
+
+D. Comparación de tres estados psicológicos del mismo personaje.
+
+E. Marcha y carrera sobre superficies irregulares.
+
+F. Interacción con mobiliario.
+
+G. Manipulación de recipientes y transporte de materiales.
+
+H. Comparación de vestimentas.
+
+I. Transición entre interior y exterior.
+
+J. Comparación de iluminación ambiental.
+
+K. Seguimiento cinematográfico durante desplazamientos.
+
+L. Escena autónoma con 24 personajes visibles.
+
+M. Activación del nivel cinematográfico sin modificar la simulación.
+
+N. Conservación y recuperación de identidades visuales.
+
+O. Comparación de rendimiento con V0.12.
+
+## 24. Criterios de aceptación visual
+
+Evalúa mediante capturas y mediciones:
+
+- Anatomía.
+- Silueta.
+- Diferenciación de personajes.
+- Identidad facial.
+- Naturalidad de movimiento.
+- Contacto de pies.
+- Contacto manual.
+- Intersecciones de prendas.
+- Expresividad.
+- Coherencia psicológica visible.
+- Calidad de iluminación.
+- Coherencia de materiales.
+- Oclusiones de cámara.
+- Continuidad cinematográfica.
+- Legibilidad de subtítulos.
+- Autenticidad histórica.
+- Rendimiento.
+
+Incluye una evaluación cualitativa explícita cuando una mejora no pueda medirse adecuadamente mediante una cifra.
+
+No confundas el número de huesos, polígonos o texturas con realismo visual.
+
+## 25. Regresiones y estabilidad
+
+Conserva las pruebas funcionales anteriores.
+
+Comprueba especialmente:
+
+- Cinco perspectivas narrativas.
+- Quince combinaciones de campaña.
+- Las 96 identidades.
+- Independencia del director narrativo.
+- Persistencia de historias y recuerdos.
+- Contabilidad de recursos.
+- Restauración de partidas.
+- Equivalencia entre configuraciones gráficas.
+- Funcionamiento sin sonido.
+- Reconstrucción reproducible.
+
+Investiga las regresiones operativas, la espera acumulada y la disminución de entregas observadas en V0.12.
+
+No sacrifiques la autonomía de los personajes para mejorar su representación visual.
+
+## 26. Demostración cinematográfica
+
+Genera una demostración de aproximadamente dos minutos.
+
+La demostración deberá mostrar:
+
+1. Comparación V0.12 y V0.13.
+2. Primeros planos faciales.
+3. Identidades humanas diferenciadas.
+4. Desplazamientos naturales.
+5. Actividades domésticas.
+6. Manipulación de objetos.
+7. Conversaciones autónomas.
+8. Expresiones psicológicas contextualizadas.
+9. Ambientes exteriores e interiores.
+10. Dirección cinematográfica.
+11. Seguimiento continuo de una historia emergente.
+
+Utiliza exclusivamente capturas del motor ejecutable.
+
+Identifica adecuadamente los saltos temporales.
+
+No utilices imágenes generadas externamente para aparentar una calidad gráfica que el simulador todavía no posee.
+
+## 27. Entregables
+
+Entrega:
+
+- Placilla-1891-V0.13.html.
+- Placilla-1891-V0.13-fuentes.zip.
+- Placilla-1891-V0.13-demo-cinematografica.mp4.
+- Placilla-1891-V0.13-comparativa.pdf.
+- Placilla-1891-V0.13-benchmark.html.
+- Placilla-1891-V0.13-informe.md.
+- Placilla-1891-V0.13-experimentos.json.
+- Placilla-1891-V0.13-mediciones.csv.
+- DigitalHumanSystem.md.
+- FacialExpressionSystem.md.
+- HumanMotionSystem.md.
+- PsychologicalBodyLanguageSystem.md.
+- HistoricalClothingSystem.md.
+- CinematicLightingSystem.md.
+- CinematicDirector.md.
+- Registro-de-licencias.md.
+- CHANGELOG.md.
+
+Incluye los recursos necesarios y las instrucciones para reconstruir el ejecutable.
+
+## 28. Evaluación crítica final
+
+Compara los resultados con V0.12.
+
+Identifica:
+
+- Qué mejoras visuales son claramente perceptibles.
+- Qué sistemas funcionan dentro de la simulación real.
+- Qué funcionalidades permanecen experimentales.
+- Qué aproximaciones anatómicas continúan siendo visibles.
+- Qué costes gráficos adicionales existen.
+- Qué limitaciones requieren modelos o recursos externos.
+- Qué resultados no pudieron comprobarse.
+- Qué objetivos requieren hardware gráfico dedicado.
+
+Determina si resulta conveniente continuar hacia V0.14 — Performance & Scalability Optimization o realizar primero un refinamiento visual específico.
+
+El objetivo fundamental es que los habitantes de Placilla dejen de percibirse como figuras animadas y comiencen a transmitir la sensación de personas que poseen una identidad, una historia y una vida propia.

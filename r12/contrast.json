@@ -1,0 +1,94 @@
+{
+ "candidate": {
+  "at": 31420,
+  "who": 88,
+  "target": 79,
+  "anchor": 920,
+  "choices": [
+   [
+    79,
+    0.14408765571950916
+   ],
+   [
+    89,
+    0.13636491062578407
+   ],
+   [
+    12,
+    0.08
+   ],
+   [
+    84,
+    0
+   ],
+   [
+    90,
+    0
+   ]
+  ],
+  "goal": {
+   "g": "Conversar",
+   "v": 0.5773779643513158,
+   "env": -0.008997095373778895,
+   "total": 0.5683808689775369
+  }
+ },
+ "old": {
+  "id": 920,
+  "at": 27302,
+  "kind": "Encuentro",
+  "text": "Conversación con Raimundo Palma",
+  "from": null,
+  "peer": 79,
+  "actor": 88,
+  "region": 0,
+  "x": -15.13,
+  "z": -15.45,
+  "previous": "Agua",
+  "goal": "Conversar",
+  "needs": [
+   0.441,
+   0.056,
+   0.097,
+   0.169
+  ],
+  "mood": 0.384,
+  "edge": {
+   "f": 0.092,
+   "trust": 0.514,
+   "mood": 0.384,
+   "social": 0.19
+  },
+  "before": {
+   "f": 0,
+   "trust": null,
+   "mood": 0.349,
+   "social": 1
+  },
+  "message": {
+   "region": 3,
+   "g": "Agua",
+   "at": 26831,
+   "ratio": 0.34545454545454546,
+   "path": [
+    79,
+    88
+   ],
+   "confidence": 0.86,
+   "expires": 41231,
+   "heard": 27302
+  },
+  "words": "Raimundo Palma · Mi oficio es el de corresponsal.\nLeonor Santos · Mi oficio es el de auxiliar sanitaria.",
+  "memory": "88-14"
+ },
+ "same": true,
+ "actual": [
+  "Conversar",
+  79
+ ],
+ "without": [
+  "Conversar",
+  89
+ ],
+ "changed": true
+}

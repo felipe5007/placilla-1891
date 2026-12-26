@@ -1,0 +1,1426 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> npm run build && node motionTest.cjs && node exercise.cjs && node humanChecks.cjs && node paths.cjs && node labtest.cjs && node suite.cjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> build
+> node build.cjs
+
+[{"name":"Plano","speed":0,"count":478,"gap":4.229800341527607e-16,"mean":5.62719836658153e-17,"bad":0,"drift":4.47545209131181e-16,"knee":0.28348961326128963,"ankle":0.15159459022550323,"penetration":0,"maxJump":3.3306690738754696e-16},{"name":"Plano","speed":1.25,"count":294,"gap":3.931736152463165e-16,"mean":1.8247925648339536e-17,"bad":0,"drift":1.7843618982877262e-15,"knee":1.183797807164413,"ankle":0.7181367251667855,"penetration":0,"maxJump":0.01701716408515752},{"name":"Plano","speed":3.5,"count":206,"gap":0,"mean":0,"bad":0,"drift":3.554475070692536e-15,"knee":1.6795779314295294,"ankle":1.124880658564849,"penetration":0,"maxJump":0.03654605989973958},{"name":"Subida","speed":0,"count":478,"gap":4.102621020685149e-16,"mean":5.802613735856312e-17,"bad":0,"drift":4.451720917549152e-16,"knee":0.3687540509699609,"ankle":0.35494679321062284,"penetration":0,"maxJump":3.3306690738754696e-16},{"name":"Subida","speed":1.25,"count":294,"gap":6.661338147750939e-16,"mean":3.3514385522273005e-17,"bad":0,"drift":1.8973529592694716e-15,"knee":1.468000096136782,"ankle":0.9415722183464472,"penetration":0,"maxJump":0.01406885445044681},{"name":"Subida","speed":3.5,"count":201,"gap":0,"mean":0,"bad":0,"drift":7.324120025506357e-15,"knee":1.9456970941595733,"ankle":1.21,"penetration":0,"maxJump":0.04586967445440249},{"name":"Bajada","speed":0,"count":478,"gap":4.2327252813834093e-16,"mean":6.006026394493341e-17,"bad":0,"drift":4.47545209131181e-16,"knee":0.3687682286213099,"ankle":0.04614026387175008,"penetration":0,"maxJump":3.3306690738754696e-16},{"name":"Bajada","speed":1.25,"count":294,"gap":6.661338147750939e-16,"mean":3.143743768708989e-17,"bad":0,"drift":1.8611246613218695e-15,"knee":1.4641765434682539,"ankle":0.8563838766541917,"penetration":0,"maxJump":0.025992527807465082},{"name":"Bajada","speed":3.5,"count":201,"gap":0,"mean":0,"bad":0,"drift":7.229248575812844e-15,"knee":1.8913470495413385,"ankle":1.1262117575786474,"penetration":0,"maxJump":0.033285203312555356},{"name":"Rocas","speed":0,"count":478,"gap":4.423544863740858e-16,"mean":6.036692531254856e-17,"bad":0,"drift":4.44522679167363e-16,"knee":0.827272730935341,"ankle":0.4940883452008589,"penetration":0,"maxJump":0.0000023550156605933736},{"name":"Rocas","speed":1.25,"count":294,"gap":4.996003610813204e-16,"mean":2.91067717924952e-17,"bad":0,"drift":1.9389211565826713e-15,"knee":1.5288563430351325,"ankle":1.1041192100868384,"penetration":0,"maxJump":0.009946577627416575},{"name":"Rocas","speed":3.5,"count":206,"gap":0,"mean":0,"bad":0,"drift":7.136638043596532e-15,"knee":1.9291108242220556,"ankle":1.21,"penetration":0,"maxJump":0.037291686014435776},{"name":"Escalones","speed":0,"count":478,"gap":4.229800341527607e-16,"mean":5.62719836658153e-17,"bad":0,"drift":4.47545209131181e-16,"knee":0.28348961326128963,"ankle":0.15159459022550323,"penetration":0,"maxJump":3.3306690738754696e-16},{"name":"Escalones","speed":1.25,"count":294,"gap":4.440892098500626e-16,"mean":3.379760568161616e-17,"bad":0,"drift":1.831026719408895e-15,"knee":1.6486447125192771,"ankle":1.21,"penetration":0,"maxJump":0.020120510662728353},{"name":"Escalones","speed":3.5,"count":205,"gap":0,"mean":0,"bad":0,"drift":0.00777421834049985,"knee":2.082549791420263,"ankle":1.21,"penetration":-0.0036171333505110592,"maxJump":0.06489030681362751},{"name":"Irregular","speed":0,"count":478,"gap":4.145989107584569e-16,"mean":5.957940440399841e-17,"bad":0,"drift":4.452937511764772e-16,"knee":0.49391463906966193,"ankle":0.545438145014908,"penetration":0,"maxJump":0.000002355015660704396},{"name":"Irregular","speed":1.25,"count":294,"gap":4.475586568020162e-16,"mean":2.962895896128414e-17,"bad":0,"drift":1.8126324738138794e-15,"knee":1.4983796700671883,"ankle":1.0565490996597535,"penetration":0,"maxJump":0.026370754959388343},{"name":"Irregular","speed":3.5,"count":207,"gap":0,"mean":0,"bad":0,"drift":7.19169406124387e-15,"knee":1.8715776723297544,"ankle":1.21,"penetration":0,"maxJump":0.03721329504305826}]
+{"total":8640,"maxYaw":0.07453758184602144,"closed":129,"eye":123,"breath":481,"jaw":520,"costs":{"ticks":14040,"foot":98.9745900000029,"arms":93.40435299999729,"skin":85.85285700000301,"total":363.0368679999917},"signatures":24}
+[
+  {
+    "item": "Reposo",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Respirar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Parpadear",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Observar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Cruzar brazos",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Cambiar peso",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.6465982131826933e-16,
+    "knee": 0.4788472886696891
+  },
+  {
+    "item": "Rascar cabeza",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Ajustar ropa",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Acomodar sombrero",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Sentarse",
+    "maxDelta": 0.014410637280489969,
+    "bottom": -1.9021871711164143e-16,
+    "knee": 0.3447966656514909
+  },
+  {
+    "item": "Levantarse",
+    "maxDelta": 0.005567623426431689,
+    "bottom": -2.47337306899575e-16,
+    "knee": 0.4173479765321098
+  },
+  {
+    "item": "Agacharse",
+    "maxDelta": 0.024451290041919482,
+    "bottom": -2.181692324516041e-16,
+    "knee": 0.4321141847245903
+  },
+  {
+    "item": "Arrodillarse",
+    "maxDelta": 0.02871136257072404,
+    "bottom": -0.002359636363460718,
+    "knee": 0.10584919602515458
+  },
+  {
+    "item": "Estirarse",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Descansar",
+    "maxDelta": 0.0037398015550208497,
+    "bottom": -2.7400998147520376e-16,
+    "knee": 0.45316665947642476
+  },
+  {
+    "item": "Beber",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402,
+    "closest": 0.0023827241624132384,
+    "worst": 0.004114531833507025,
+    "held": 117
+  },
+  {
+    "item": "Recoger",
+    "maxDelta": 0.0041343880403401645,
+    "bottom": -1.7673969902960864e-16,
+    "knee": 0.4295325454659771,
+    "closest": 0.011209251064791537,
+    "worst": 0.012416030280631513,
+    "held": 117
+  },
+  {
+    "item": "Transportar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402,
+    "closest": 0.011312973241422775,
+    "worst": 0.01231430548032214,
+    "held": 117
+  },
+  {
+    "item": "Manipular",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402,
+    "closest": 0,
+    "worst": 0.0042797525603194,
+    "held": 117
+  },
+  {
+    "item": "Señalar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Saludar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Conversar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Escuchar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Ayudar",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Atender",
+    "maxDelta": 0.02871136257072404,
+    "bottom": -0.002359636363460718,
+    "knee": 0.10584919602515458
+  },
+  {
+    "item": "Limpiar rostro",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Rendición",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Quieto",
+    "maxDelta": 3.3306690738754696e-16,
+    "bottom": -2.531490639731673e-16,
+    "knee": 0.4788465310069402
+  },
+  {
+    "item": "Lento",
+    "maxDelta": 0.004370862469830206,
+    "bottom": -1.9319051504146985e-16,
+    "knee": 0.41549466187660755
+  },
+  {
+    "item": "Caminar",
+    "maxDelta": 0.01407406872727024,
+    "bottom": -2.6882662761607486e-16,
+    "knee": 0.3974527544197914
+  },
+  {
+    "item": "Apurado",
+    "maxDelta": 0.01717728550630271,
+    "bottom": -1.9569068592679534e-16,
+    "knee": 0.38160625221342337
+  },
+  {
+    "item": "Trotar",
+    "maxDelta": 0.026780322574681104,
+    "bottom": -1.8869454610971697e-16,
+    "knee": 0.339304599120452
+  },
+  {
+    "item": "Correr",
+    "maxDelta": 0.015942278710749602,
+    "bottom": -1.7673969902960864e-16,
+    "knee": 0.367635635944609
+  },
+  {
+    "item": "Retroceder",
+    "maxDelta": 0.004951085679549716,
+    "bottom": -2.719352501130267e-16,
+    "knee": 0.41427248042378306
+  },
+  {
+    "item": "Lateral",
+    "maxDelta": 0.00989625640052294,
+    "bottom": -1.92510937839584e-16,
+    "knee": 0.4316083960600508
+  },
+  {
+    "item": "Girar",
+    "maxDelta": 0.0024355503458353134,
+    "bottom": -2.511692711607345e-16,
+    "knee": 0.4637007222096192
+  },
+  {
+    "item": "Frenar y partir",
+    "maxDelta": 0.017897535503758832,
+    "bottom": -2.5270063796998186e-16,
+    "knee": 0.39535771361485306
+  },
+  {
+    "item": "Comunidad",
+    "maxDelta": 0.015385084268460414,
+    "bottom": -2.7983266708133447e-16,
+    "knee": 0.3686462367620569,
+    "closest": 0.010505380854151564,
+    "worst": 0.011680894941531489,
+    "held": 117
+  }
+]
+{
+  "poses": 480,
+  "vertices": 2134600,
+  "maxSlopeGap": 3.552713678800501e-15,
+  "heights": [
+    1.8020753591846645,
+    1.6705521640898304,
+    1.854001174596096,
+    1.7031056924934749,
+    1.7824882265799449,
+    1.8598166500213456,
+    1.7437740369348553,
+    1.8549642007697642,
+    1.7827432490992212,
+    1.8578142244655762,
+    1.7199601475605117,
+    1.7880576478169505,
+    1.8874646182575585,
+    1.7834897663346059,
+    1.8641428872920223,
+    1.7438849088975275,
+    1.813613460413638,
+    1.7187644054050626,
+    1.818418180837151,
+    1.9215186709338674,
+    1.8034960202170964,
+    1.8941916426628538,
+    1.7495995295230706,
+    1.8180321379047921
+  ],
+  "records": [
+    {
+      "i": 0,
+      "p": {
+        "seed": 189104,
+        "female": true,
+        "age": 40,
+        "height": 170,
+        "build": 111,
+        "shoulder": 1.0110725932754576,
+        "leg": 1.0191571770282462,
+        "arm": 1.0190093598887324,
+        "face": 94,
+        "jaw": 1.0806190883927047,
+        "nose": 1.0327217060048133,
+        "hair": 1,
+        "brow": 0.7790381239261478,
+        "beard": 0,
+        "tone": 2,
+        "posture": 7,
+        "wear": 36,
+        "wet": 0.10893038253765554,
+        "cloth": 0
+      },
+      "lods": [
+        {
+          "tri": 24788,
+          "bytes": 1051320
+        },
+        {
+          "tri": 4700,
+          "bytes": 204744
+        },
+        {
+          "tri": 1974,
+          "bytes": 87084
+        },
+        {
+          "tri": 1270,
+          "bytes": 56940
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "p": {
+        "seed": 196297,
+        "female": true,
+        "age": 32,
+        "height": 159,
+        "build": 114,
+        "shoulder": 1.0369445923017337,
+        "leg": 1.0126647044345736,
+        "arm": 0.9617507161013782,
+        "face": 102,
+        "jaw": 1.0482127829943784,
+        "nose": 1.1154217555001378,
+        "hair": 2,
+        "brow": 1.1681912531144916,
+        "beard": 0,
+        "tone": 1,
+        "posture": 3,
+        "wear": 73,
+        "wet": 0.18676752950064837,
+        "cloth": 1
+      },
+      "lods": [
+        {
+          "tri": 27384,
+          "bytes": 1162512
+        },
+        {
+          "tri": 5504,
+          "bytes": 240528
+        },
+        {
+          "tri": 2074,
+          "bytes": 91428
+        },
+        {
+          "tri": 1342,
+          "bytes": 59964
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "p": {
+        "seed": 203490,
+        "female": false,
+        "age": 24,
+        "height": 174,
+        "build": 89,
+        "shoulder": 0.9628165913280099,
+        "leg": 1.006172231840901,
+        "arm": 0.9844920723140239,
+        "face": 92,
+        "jaw": 1.015806477596052,
+        "nose": 1.1981218049954623,
+        "hair": 3,
+        "brow": 0.9573443823028356,
+        "beard": 0,
+        "tone": 0,
+        "posture": 0,
+        "wear": 18,
+        "wet": 0.051025596437975766,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 25548,
+          "bytes": 1084680
+        },
+        {
+          "tri": 4988,
+          "bytes": 217992
+        },
+        {
+          "tri": 2222,
+          "bytes": 98508
+        },
+        {
+          "tri": 1446,
+          "bytes": 65052
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "p": {
+        "seed": 210683,
+        "female": false,
+        "age": 53,
+        "height": 162,
+        "build": 92,
+        "shoulder": 0.9886885903542861,
+        "leg": 0.9996797592472285,
+        "arm": 1.0072334285266697,
+        "face": 100,
+        "jaw": 0.9834001721977256,
+        "nose": 0.8408218544907868,
+        "hair": 0,
+        "brow": 0.7464975114911794,
+        "beard": 0,
+        "tone": 3,
+        "posture": 4,
+        "wear": 49,
+        "wet": 0.18807417210657149,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 25360,
+          "bytes": 1076640
+        },
+        {
+          "tri": 4932,
+          "bytes": 215496
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "p": {
+        "seed": 217876,
+        "female": false,
+        "age": 45,
+        "height": 171,
+        "build": 95,
+        "shoulder": 1.0145605893805623,
+        "leg": 0.9931872866535559,
+        "arm": 1.0299747847393155,
+        "face": 108,
+        "jaw": 0.9509938667993992,
+        "nose": 0.9235219039861113,
+        "hair": 0,
+        "brow": 1.1356506406795233,
+        "beard": 3,
+        "tone": 1,
+        "posture": -1,
+        "wear": 80,
+        "wet": 0.10512274777516722,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 25644,
+          "bytes": 1088712
+        },
+        {
+          "tri": 5048,
+          "bytes": 220512
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "p": {
+        "seed": 225069,
+        "female": false,
+        "age": 38,
+        "height": 180,
+        "build": 98,
+        "shoulder": 1.0404325884068384,
+        "leg": 0.9866948140598834,
+        "arm": 0.9727161409519612,
+        "face": 99,
+        "jaw": 0.9185875614010729,
+        "nose": 1.0062219534814358,
+        "hair": 1,
+        "brow": 0.9248037698678672,
+        "beard": 2,
+        "tone": 3,
+        "posture": 3,
+        "wear": 23,
+        "wet": 0.022171323443762957,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 26396,
+          "bytes": 1120872
+        },
+        {
+          "tri": 5272,
+          "bytes": 230496
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 6,
+      "p": {
+        "seed": 232262,
+        "female": false,
+        "age": 30,
+        "height": 168,
+        "build": 101,
+        "shoulder": 0.9663045874331146,
+        "leg": 0.9802023414662108,
+        "arm": 0.995457497164607,
+        "face": 107,
+        "jaw": 0.8861812560027464,
+        "nose": 1.0889220029767603,
+        "hair": 2,
+        "brow": 0.7139568990562111,
+        "beard": 2,
+        "tone": 1,
+        "posture": 7,
+        "wear": 54,
+        "wet": 0.1592198991123587,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 26396,
+          "bytes": 1120872
+        },
+        {
+          "tri": 5272,
+          "bytes": 230496
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "p": {
+        "seed": 239455,
+        "female": false,
+        "age": 22,
+        "height": 177,
+        "build": 104,
+        "shoulder": 0.9921765864593908,
+        "leg": 0.9737098688725382,
+        "arm": 1.0181988533772528,
+        "face": 97,
+        "jaw": 0.8537749506044201,
+        "nose": 1.1716220524720848,
+        "hair": 3,
+        "brow": 1.103110028244555,
+        "beard": 1,
+        "tone": 4,
+        "posture": 1,
+        "wear": 86,
+        "wet": 0.07626847478095442,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 26300,
+          "bytes": 1116840
+        },
+        {
+          "tri": 5212,
+          "bytes": 227976
+        },
+        {
+          "tri": 2222,
+          "bytes": 98508
+        },
+        {
+          "tri": 1446,
+          "bytes": 65052
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "p": {
+        "seed": 246648,
+        "female": false,
+        "age": 51,
+        "height": 166,
+        "build": 107,
+        "shoulder": 1.018048585485667,
+        "leg": 1.0272173962788655,
+        "arm": 0.9609402095898986,
+        "face": 105,
+        "jaw": 1.1113686452060938,
+        "nose": 0.8143221019674093,
+        "hair": 0,
+        "brow": 0.8922631574328989,
+        "beard": 1,
+        "tone": 2,
+        "posture": 5,
+        "wear": 29,
+        "wet": 0.21331705044955016,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 26112,
+          "bytes": 1108800
+        },
+        {
+          "tri": 5156,
+          "bytes": 225480
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    },
+    {
+      "i": 9,
+      "p": {
+        "seed": 253841,
+        "female": false,
+        "age": 43,
+        "height": 174,
+        "build": 110,
+        "shoulder": 1.043920584511943,
+        "leg": 1.020724923685193,
+        "arm": 0.9836815658025443,
+        "face": 95,
+        "jaw": 1.0789623398077675,
+        "nose": 0.8970221514627338,
+        "hair": 1,
+        "brow": 1.2814162866212429,
+        "beard": 0,
+        "tone": 0,
+        "posture": 0,
+        "wear": 60,
+        "wet": 0.1303656261181459,
+        "cloth": 4
+      },
+      "lods": [
+        {
+          "tri": 25736,
+          "bytes": 1092720
+        },
+        {
+          "tri": 5044,
+          "bytes": 220488
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    },
+    {
+      "i": 10,
+      "p": {
+        "seed": 261034,
+        "female": false,
+        "age": 35,
+        "height": 163,
+        "build": 113,
+        "shoulder": 0.9697925835382193,
+        "leg": 1.0142324510915204,
+        "arm": 1.0064229220151901,
+        "face": 103,
+        "jaw": 1.046556034409441,
+        "nose": 0.9797222009580583,
+        "hair": 2,
+        "brow": 1.0705694158095866,
+        "beard": 3,
+        "tone": 3,
+        "posture": 4,
+        "wear": 3,
+        "wet": 0.04741420178674161,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 25644,
+          "bytes": 1088712
+        },
+        {
+          "tri": 5048,
+          "bytes": 220512
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 11,
+      "p": {
+        "seed": 268227,
+        "female": false,
+        "age": 27,
+        "height": 172,
+        "build": 88,
+        "shoulder": 0.9956645825644954,
+        "leg": 1.0077399784978478,
+        "arm": 1.0291642782278358,
+        "face": 93,
+        "jaw": 1.0141497290111146,
+        "nose": 1.0624222504533827,
+        "hair": 3,
+        "brow": 0.8597225449979304,
+        "beard": 3,
+        "tone": 0,
+        "posture": -1,
+        "wear": 34,
+        "wet": 0.18446277745533735,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 25832,
+          "bytes": 1096752
+        },
+        {
+          "tri": 5104,
+          "bytes": 223008
+        },
+        {
+          "tri": 2302,
+          "bytes": 102012
+        },
+        {
+          "tri": 1502,
+          "bytes": 67548
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "p": {
+        "seed": 275420,
+        "female": false,
+        "age": 57,
+        "height": 180,
+        "build": 91,
+        "shoulder": 1.0215365815907715,
+        "leg": 1.0012475059041752,
+        "arm": 0.9719056344404816,
+        "face": 101,
+        "jaw": 0.9817434236127882,
+        "nose": 1.1451222999487072,
+        "hair": 0,
+        "brow": 1.2488756741862743,
+        "beard": 2,
+        "tone": 3,
+        "posture": 2,
+        "wear": 65,
+        "wet": 0.10151135312393307,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 26396,
+          "bytes": 1120872
+        },
+        {
+          "tri": 5272,
+          "bytes": 230496
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "p": {
+        "seed": 282613,
+        "female": false,
+        "age": 49,
+        "height": 169,
+        "build": 94,
+        "shoulder": 1.047408580617048,
+        "leg": 0.9947550333105027,
+        "arm": 0.9946469906531274,
+        "face": 91,
+        "jaw": 0.9493371182144619,
+        "nose": 0.7878223494440317,
+        "hair": 1,
+        "brow": 1.0380288033746181,
+        "beard": 2,
+        "tone": 1,
+        "posture": 6,
+        "wear": 8,
+        "wet": 0.01855992879252881,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 26396,
+          "bytes": 1120872
+        },
+        {
+          "tri": 5272,
+          "bytes": 230496
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 14,
+      "p": {
+        "seed": 289806,
+        "female": false,
+        "age": 41,
+        "height": 177,
+        "build": 97,
+        "shoulder": 0.9732805796433239,
+        "leg": 0.9882625607168302,
+        "arm": 1.0173883468657732,
+        "face": 99,
+        "jaw": 0.9169308128161355,
+        "nose": 0.8705223989393562,
+        "hair": 1,
+        "brow": 0.8271819325629621,
+        "beard": 1,
+        "tone": 4,
+        "posture": 1,
+        "wear": 39,
+        "wet": 0.15560850446112454,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 26112,
+          "bytes": 1108800
+        },
+        {
+          "tri": 5156,
+          "bytes": 225480
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "p": {
+        "seed": 296999,
+        "female": false,
+        "age": 33,
+        "height": 166,
+        "build": 100,
+        "shoulder": 0.9991525786696002,
+        "leg": 0.9817700881231576,
+        "arm": 0.9601297030784189,
+        "face": 107,
+        "jaw": 0.8845245074178092,
+        "nose": 0.9532224484346807,
+        "hair": 2,
+        "brow": 1.216335061751306,
+        "beard": 1,
+        "tone": 2,
+        "posture": 5,
+        "wear": 71,
+        "wet": 0.07265708012972028,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 26112,
+          "bytes": 1108800
+        },
+        {
+          "tri": 5156,
+          "bytes": 225480
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    },
+    {
+      "i": 16,
+      "p": {
+        "seed": 304192,
+        "female": false,
+        "age": 25,
+        "height": 175,
+        "build": 103,
+        "shoulder": 1.0250245776958764,
+        "leg": 0.975277615529485,
+        "arm": 0.9828710592910647,
+        "face": 97,
+        "jaw": 0.8521182020194829,
+        "nose": 1.0359224979300052,
+        "hair": 3,
+        "brow": 1.0054881909396498,
+        "beard": 0,
+        "tone": 4,
+        "posture": 0,
+        "wear": 14,
+        "wet": 0.20970565579831602,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 25548,
+          "bytes": 1084680
+        },
+        {
+          "tri": 4988,
+          "bytes": 217992
+        },
+        {
+          "tri": 2222,
+          "bytes": 98508
+        },
+        {
+          "tri": 1446,
+          "bytes": 65052
+        }
+      ]
+    },
+    {
+      "i": 17,
+      "p": {
+        "seed": 311385,
+        "female": false,
+        "age": 54,
+        "height": 163,
+        "build": 106,
+        "shoulder": 0.9508965767221524,
+        "leg": 1.0287851429358124,
+        "arm": 1.0056124155037105,
+        "face": 106,
+        "jaw": 1.1097118966211563,
+        "nose": 1.1186225474253297,
+        "hair": 0,
+        "brow": 0.7946413201279938,
+        "beard": 3,
+        "tone": 2,
+        "posture": 4,
+        "wear": 45,
+        "wet": 0.12675423146691173,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 25644,
+          "bytes": 1088712
+        },
+        {
+          "tri": 5048,
+          "bytes": 220512
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 18,
+      "p": {
+        "seed": 318578,
+        "female": false,
+        "age": 46,
+        "height": 172,
+        "build": 109,
+        "shoulder": 0.9767685757484287,
+        "leg": 1.0222926703421398,
+        "arm": 1.0283537717163562,
+        "face": 96,
+        "jaw": 1.07730559122283,
+        "nose": 1.2013225969206542,
+        "hair": 1,
+        "brow": 1.1837944493163377,
+        "beard": 3,
+        "tone": 0,
+        "posture": -2,
+        "wear": 76,
+        "wet": 0.043802807135507466,
+        "cloth": 4
+      },
+      "lods": [
+        {
+          "tri": 26020,
+          "bytes": 1104792
+        },
+        {
+          "tri": 5160,
+          "bytes": 225504
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 19,
+      "p": {
+        "seed": 325771,
+        "female": false,
+        "age": 39,
+        "height": 181,
+        "build": 112,
+        "shoulder": 1.002640574774705,
+        "leg": 1.0158001977484672,
+        "arm": 0.971095127929002,
+        "face": 104,
+        "jaw": 1.0448992858245036,
+        "nose": 0.8440226464159787,
+        "hair": 2,
+        "brow": 0.9729475785046815,
+        "beard": 2,
+        "tone": 3,
+        "posture": 2,
+        "wear": 19,
+        "wet": 0.1808513828041032,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 26396,
+          "bytes": 1120872
+        },
+        {
+          "tri": 5272,
+          "bytes": 230496
+        },
+        {
+          "tri": 2266,
+          "bytes": 100356
+        },
+        {
+          "tri": 1474,
+          "bytes": 66228
+        }
+      ]
+    },
+    {
+      "i": 20,
+      "p": {
+        "seed": 332964,
+        "female": false,
+        "age": 31,
+        "height": 169,
+        "build": 87,
+        "shoulder": 1.028512573800981,
+        "leg": 1.0093077251547946,
+        "arm": 0.9938364841416478,
+        "face": 94,
+        "jaw": 1.0124929804261773,
+        "nose": 0.9267226959113032,
+        "hair": 3,
+        "brow": 0.7621007076930254,
+        "beard": 2,
+        "tone": 1,
+        "posture": 6,
+        "wear": 50,
+        "wet": 0.09789995847269893,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 26584,
+          "bytes": 1128912
+        },
+        {
+          "tri": 5328,
+          "bytes": 232992
+        },
+        {
+          "tri": 2302,
+          "bytes": 102012
+        },
+        {
+          "tri": 1502,
+          "bytes": 67548
+        }
+      ]
+    },
+    {
+      "i": 21,
+      "p": {
+        "seed": 340157,
+        "female": false,
+        "age": 23,
+        "height": 178,
+        "build": 90,
+        "shoulder": 0.9543845728272572,
+        "leg": 1.0028152525611223,
+        "arm": 1.0165778403542935,
+        "face": 102,
+        "jaw": 0.980086675027851,
+        "nose": 1.0094227454066278,
+        "hair": 0,
+        "brow": 1.1512538368813692,
+        "beard": 1,
+        "tone": 4,
+        "posture": 1,
+        "wear": 81,
+        "wet": 0.014948534141294658,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 26112,
+          "bytes": 1108800
+        },
+        {
+          "tri": 5156,
+          "bytes": 225480
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    },
+    {
+      "i": 22,
+      "p": {
+        "seed": 347350,
+        "female": false,
+        "age": 52,
+        "height": 167,
+        "build": 93,
+        "shoulder": 0.9802565718535333,
+        "leg": 0.9963227799674496,
+        "arm": 1.0393191965669393,
+        "face": 92,
+        "jaw": 0.9476803696295246,
+        "nose": 1.092122794901952,
+        "hair": 1,
+        "brow": 0.9404069660697132,
+        "beard": 0,
+        "tone": 1,
+        "posture": 5,
+        "wear": 25,
+        "wet": 0.1519971098098904,
+        "cloth": 2
+      },
+      "lods": [
+        {
+          "tri": 25360,
+          "bytes": 1076640
+        },
+        {
+          "tri": 4932,
+          "bytes": 215496
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    },
+    {
+      "i": 23,
+      "p": {
+        "seed": 354543,
+        "female": false,
+        "age": 44,
+        "height": 175,
+        "build": 96,
+        "shoulder": 1.0061285708798096,
+        "leg": 0.989830307373777,
+        "arm": 0.982060552779585,
+        "face": 100,
+        "jaw": 0.9152740642311983,
+        "nose": 1.1748228443972768,
+        "hair": 2,
+        "brow": 0.7295600952580571,
+        "beard": 0,
+        "tone": 4,
+        "posture": -1,
+        "wear": 56,
+        "wet": 0.06904568547848612,
+        "cloth": 3
+      },
+      "lods": [
+        {
+          "tri": 25360,
+          "bytes": 1076640
+        },
+        {
+          "tri": 4932,
+          "bytes": 215496
+        },
+        {
+          "tri": 2186,
+          "bytes": 96852
+        },
+        {
+          "tri": 1418,
+          "bytes": 63732
+        }
+      ]
+    }
+  ]
+}
+APPEARANCE RESTORE PASS
+{
+  results: [
+    [ 0, 'help', 4 ],  [ 0, 'call', 4 ],
+    [ 0, 'leave', 4 ], [ 1, 'help', 4 ],
+    [ 1, 'call', 4 ],  [ 1, 'leave', 4 ],
+    [ 2, 'help', 4 ],  [ 2, 'call', 4 ],
+    [ 2, 'leave', 4 ], [ 3, 'help', 4 ],
+    [ 3, 'call', 4 ],  [ 3, 'leave', 4 ],
+    [ 4, 'help', 4 ],  [ 4, 'call', 4 ],
+    [ 4, 'leave', 4 ]
+  ],
+  physical: {
+    reached: [
+      { name: 'Fogata', steps: 16 },
+      { name: 'Corral', steps: 25 },
+      { name: 'Quebrada', steps: 48 },
+      { name: 'Mirador', steps: 59 }
+    ],
+    stopsSeen: 4,
+    types: {
+      'árbol': 140,
+      roca: 546,
+      objeto: 14,
+      carpa: 144,
+      corredor: 8,
+      edificio: 147,
+      cerco: 172,
+      barril: 10,
+      sacos: 5,
+      mesa: 10,
+      corral: 102,
+      bebedero: 3,
+      fogata: 1,
+      campamento: 22
+    },
+    samples: 8310,
+    jumps: 0,
+    maxGap: 1.1901965413230187e-8,
+    flightSamples: 1,
+    elevation: 0.8971623238250199,
+    avoided: true
+  },
+  checks: {
+    samples: 24964,
+    reference: 31790295,
+    indexed: 23745,
+    obstacles: 1327,
+    signals: 1,
+    sceneCount: 144
+  }
+}
+[["01　Rosa","espera · en reposo","Apoyo en campaña 0.0 mm","1 malla · 24.788 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["02　Inés","espera · en reposo","Apoyo en campaña 0.0 mm","1 malla · 27.384 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["03　Tomás","espera · en reposo","Apoyo en campaña 0.0 mm","1 malla · 25.548 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["04　Eusebio","espera · en reposo","Apoyo en campaña 0.0 mm","1 malla · 25.360 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["05　Mateo","en reserva · en reposo","Apoyo en campaña 0.0 mm","1 malla · 25.644 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["06　Soldado 06","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.396 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["07　Soldado 07","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.396 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["08　Soldado 08","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.300 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["09　Soldado 09","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.112 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["10　Soldado 10","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 25.736 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["11　Soldado 11","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 25.644 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["12　Soldado 12","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 25.832 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["13　Soldado 13","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.396 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["14　Soldado 14","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.396 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["15　Soldado 15","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.112 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["16　Soldado 16","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.112 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["17　Soldado 17","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 25.548 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["18　Soldado 18","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 25.644 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["19　Soldado 19","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.020 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["20　Soldado 20","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.396 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["21　Soldado 21","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.584 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["22　Soldado 22","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 26.112 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["23　Soldado 23","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 25.360 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"],["24　Soldado 24","paseo · en movimiento","Apoyo en campaña 0.0 mm","1 malla · 25.360 triángulos · 1 material · LOD 0 · 32 huesos · SkinnedMesh"]]
+LAB OK
+photo 749
+I　UN PAÍS DIVIDIDO
+Habla con Tomás
+↑　Tomás · 5 m
+◇
+Te enrolaste por lealtad al presidente. Tu hermano trabaja en el puerto y hace meses que no escribe.
+2 FPS · 87 llamadas · 273124 triángulos · 621 ms · NPC 16 en cámara / 23 activos · 19 autónomos · 67 geometrías · 87 obj. en cámara · JS 48 MiB
+Aire 100 %
+Tab · Diario　 M · Mapa　 Esc · Pausa
+I　UN PAÍS DIVIDIDO
+Habla con Tomás
+↑　Tomás · 3 m
+[ E ]　Tomás
+Tomás · Manuel, llegó esto de Valparaíso. El sobre está abierto, pero la letra es de tu hermano.
+2 FPS · 86 llamadas · 274524 triángulos · 477 ms · NPC 14 en cámara / 23 activos · 19 autónomos · 68 geometrías · 86 obj. en cámara · JS 48 MiB
+Aire 99 %
+Tab · Diario　 M · Mapa　 Esc · Pausa
+INTERPRETACIÓN ESPACIAL · SIN ESCALA HISTÓRICA
+Croquis del valle
+Corral
+Quebrada
+Mirador
+Fogata
+Casa
+Campamento
+Tiendas
+Socorro
+Carreta
+N ↑
+
+Azul · tu posición　Rojo · Baúl de campaña
+
+◆　Una carta sin entregar · visita la carreta del oeste · F
+
+Volver al campo
+PLACILLA　 /　 1891
+Diario de campaña
+
+Manuel · tipógrafo de Santiago
+Recoge la carta de tu hermano
+
+ENCUENTRO OPCIONAL · F
+
+Una carta sin entregar · visita la carreta del oeste
+
+TRANSCRIPCIÓN · FICCIÓN
+
+Te enrolaste por lealtad al presidente. Tu hermano trabaja en el puerto y hace meses que no escribe.
+
+II　Placilla · Recoge la carta de tu hermano
+
+Tomás · Manuel, llegó esto de Valparaíso. El sobre está abierto, pero la letra es de tu hermano.
+
+Volver al campo
+Museo interactivo
+PLACILLA　 /　 1891
+En pausa
+
+WASD · andar　 Shift · correr　 C o Ctrl · agacharse
+Ratón o flechas · mirar　 E · interactuar　 F · carta opcional　 F3 · rendimiento
+Tab · diario　 M · mapa　 Esc · pausa
+
+SI EL RATÓN QUEDA LIBRE, ARRASTRA LA VISTA.
+
+Progreso guardado en este navegador.
+
+Continuar
+Diagnóstico
+Diario
+Mapa
+Museo interactivo
+Configuración
+Volver al inicio
+RELOAD PASS
